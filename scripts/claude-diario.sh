@@ -30,7 +30,7 @@ print(text.replace("{FECHA}", today).replace("{RECIENTES}", "; ".join(recent) or
 PY
 )
 
-answer=$(claude -p "$prompt" --model sonnet --allowedTools "WebSearch" "WebFetch" "Bash(curl:*)" </dev/null 2>>"$HOME/Library/Logs/couchtv-recomendaciones.err") \
+answer=$(claude -p "$prompt" --model haiku --allowedTools "WebSearch" "WebFetch" "Bash(curl:*)" </dev/null 2>>"$HOME/Library/Logs/couchtv-recomendaciones.err") \
   || { echo "$(date): claude falló"; exit 0; }
 if ! printf '%s' "$answer" | python3 scripts/aplicar_claude.py; then
   echo "$(date): la respuesta no sirvió, se queda el respaldo"; git checkout -q -- recomendaciones.json historial.json; exit 0
