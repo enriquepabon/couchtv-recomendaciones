@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-11-28",
+  "fecha": "2026-11-29",
   "fuente": "claude",
   "cards": [
     {
@@ -22,47 +22,56 @@
     },
     {
       "subtitle": "Hoy en Netflix",
-      "title": "Prisioneros",
-      "value": "Película · Suspenso",
-      "image": "https://images.justwatch.com/poster/99687201/s332/prisioneros.jpg",
+      "title": "El mentalista",
+      "value": "Serie · Crimen",
+      "image": "https://images.justwatch.com/poster/199614970/s332/el-mentalista.jpg",
       "app": "com.netflix.ninja"
     },
     {
       "subtitle": "Hoy en Prime Video",
-      "title": "La Empleada",
-      "value": "Película · Suspenso",
-      "image": "https://images.justwatch.com/poster/340655604/s332/the-housemaid.jpg",
+      "title": "Rocky",
+      "value": "Película · Drama",
+      "image": "https://images.justwatch.com/poster/357729685/s332/rocky.jpg",
       "app": "com.amazon.amazonvideo.livingroom"
     },
     {
       "subtitle": "Hoy en YouTube",
-      "title": "Yeison Jiménez - Hablando Claro",
+      "title": "KAROL G - Provenza (Letra)",
       "value": "Tendencia en Colombia",
-      "image": "https://i.ytimg.com/vi/EaQ3vOMuPVI/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/EXfGUu6HsxY/hqdefault.jpg",
       "app": "com.google.android.youtube.tv"
     },
     {
-      "subtitle": "IA · Portafolio",
-      "title": "Anthropic debuta en Wall Street",
-      "url": "https://www.portafolio.co/negocios/empresas/anthropic-debuta-en-wall-street-y-alcanza-una-valoracion-cercana-a-los-us-2-billones-506703",
+      "subtitle": "IA · Infobae",
+      "title": "Apple tendría su propio agente de IA",
+      "url": "https://www.infobae.com/tecno/2026/11/27/apple-tendria-su-propio-agente-de-ia-para-competir-con-openai-y-anthropic/",
       "who": [
         "kike"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "IA · Xataka",
-      "title": "IA y el problema P vs NP: cifrado a sal…",
-      "url": "https://xataka.com/investigacion/anthropic-openai-plantean-nuevas-vias-para-resolver-problema-matematico-que-pondria-jaque-seguridad-informatica-p-np",
+      "subtitle": "IA · Ecosistema Startup",
+      "title": "Google crea una internet para agentes",
+      "url": "https://ecosistemastartup.com/google-crea-una-internet-paralela-para-sus-agentes-de-ia/",
       "who": [
         "kike"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "Mundo · Infobae (EFE)",
-      "title": "Temas del día: Gaza, Haití y Malvinas",
-      "url": "https://www.infobae.com/america/agencias/2026/11/28/temas-del-dia-de-efe-internacional-del-sabado-28-de-noviembre-1200-gmt/",
+      "subtitle": "Mundo · El Español",
+      "title": "España vota en elecciones generales",
+      "url": "https://www.elespanol.com/elecciones/generales/",
+      "who": [
+        "ehilin"
+      ],
+      "tipo": "noticia"
+    },
+    {
+      "subtitle": "Mundo · FXNX",
+      "title": "OPEP+ define cuotas de petróleo 2027",
+      "url": "https://fxnx.com/es/blog/reunion-ministerial-opep-plus-29-noviembre-agenda-y-asistentes",
       "who": [
         "ehilin"
       ],

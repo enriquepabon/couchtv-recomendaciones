@@ -145,5 +145,23 @@
     "noticias_mundo": [
       "Temas del día: Gaza, Haití y Malvinas"
     ]
+  },
+  {
+    "fecha": "2026-11-29",
+    "fuente": "claude",
+    "netflix": "El mentalista",
+    "netflix_por_que": "Procedimental de misterio ligero y adictivo, entre lo más visto en Netflix Colombia hoy y buena opción para ver en pareja un domingo.",
+    "prime": "Rocky",
+    "prime_por_que": "Clásico de superación que vuelve al top de Prime Video Colombia; película completa y distinta a las series de estos días.",
+    "youtube": "KAROL G - Provenza (Letra)",
+    "youtube_por_que": "Éxito colombiano de Karol G en tendencias de YouTube Colombia, con letra para cantar frente al TV.",
+    "noticias_ia": [
+      "Apple tendría su propio agente de IA",
+      "Google crea una internet para agentes"
+    ],
+    "noticias_mundo": [
+      "España vota en elecciones generales",
+      "OPEP+ define cuotas de petróleo 2027"
+    ]
   }
 ]
