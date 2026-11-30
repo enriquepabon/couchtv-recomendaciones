@@ -163,5 +163,23 @@
       "España vota en elecciones generales",
       "OPEP+ define cuotas de petróleo 2027"
     ]
+  },
+  {
+    "fecha": "2026-11-30",
+    "fuente": "claude",
+    "mensaje_ehilin": "Preciosa, contigo cada día es un regalo",
+    "mensaje_kike": "Hoy creo oportunidades sin límite",
+    "netflix": "Palacio",
+    "netflix_por_que": "El #1 en tendencias de Colombia ahora. Recrea la toma del Palacio de Justicia de 1985, con drama intenso y hechos que marcaron al país.",
+    "youtube": "Carin Leon - Primera Cita",
+    "youtube_por_que": "El #1 en tendencias hoy en Colombia. Canción oficial del artista mexicano, perfecta para disfrutar en el TV.",
+    "noticias_ia": [
+      "Meta lanza Muse, agente IA autónom.",
+      "Anthropic: Claude Ship revisa código"
+    ],
+    "noticias_mundo": [
+      "España gira a derecha; PP gana",
+      "Irán amenaza crisis económica"
+    ]
   }
 ]
