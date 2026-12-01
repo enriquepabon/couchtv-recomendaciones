@@ -181,5 +181,23 @@
       "España gira a derecha; PP gana",
       "Irán amenaza crisis económica"
     ]
+  },
+  {
+    "fecha": "2026-12-01",
+    "fuente": "claude",
+    "mensaje_ehilin": "Preciosa, tu amor es mi brújula",
+    "mensaje_kike": "Mi excelencia atrae oportunidades",
+    "netflix": "En diciembre llegaban las brisas",
+    "netflix_por_que": "Serie colombiana de Netflix ambientada en Barranquilla, sobre 4 mujeres de alta sociedad que desafían normas. Estrena 4 dic.",
+    "youtube": "Vicente Fernández - Que de Raro",
+    "youtube_por_que": "Música legendaria trending hoy en Colombia. Letra de un clásico de los 80s. Ideal para TV.",
+    "noticias_ia": [
+      "Anthropic frena con seguridad",
+      "Google Gemini 4 Neon compite"
+    ],
+    "noticias_mundo": [
+      "Kim Jong-un viaja a China",
+      "Oposición israelí pacta gobierno"
+    ]
   }
 ]
