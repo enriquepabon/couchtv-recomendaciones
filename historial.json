@@ -202,11 +202,17 @@
   },
   {
     "fecha": "2026-12-02",
-    "fuente": "respaldo",
-    "mensaje_ehilin": "Te amo más que ayer y menos que mañana",
-    "mensaje_kike": "Mis ideas cambian vidas",
-    "netflix": "Dragon Ball Super: Beerus",
-    "prime": "El Señor de los Anillos: Los Anillos de…",
-    "youtube": "Ryan Castro \"Richy\" & SOG - MODITA ANTI…"
+    "fuente": "claude",
+    "mensaje_kike": "Hoy creo oportunidades sin medida",
+    "youtube": "Reggaeton tendencia Colombia",
+    "youtube_por_que": "Lo que domina YouTube en Colombia hoy. Música en vivo, buena calidad de sonido para ver en TV.",
+    "noticias_ia": [
+      "Claude Opus 5.5: más rápido",
+      "Google invierte $40B en Anthropic"
+    ],
+    "noticias_mundo": [
+      "Trump y Xi reducen tensiones",
+      "Tregua arancelaria EE.UU.-China"
+    ]
   }
 ]

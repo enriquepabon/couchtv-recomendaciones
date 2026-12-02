@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-02",
-  "fuente": "respaldo",
+  "fuente": "claude",
   "cards": [
     {
       "title": "Te amo más que ayer y menos que mañana",
@@ -12,7 +12,7 @@
       "style": "note"
     },
     {
-      "title": "Mis ideas cambian vidas",
+      "title": "Hoy creo oportunidades sin medida",
       "subtitle": "Para ti, Kike, cada día",
       "who": [
         "kike"
@@ -36,42 +36,42 @@
     },
     {
       "subtitle": "Hoy en YouTube",
-      "title": "Ryan Castro \"Richy\" & SOG - MODITA ANTI…",
-      "value": "Tendencia en Colombia",
+      "title": "Reggaeton tendencia Colombia",
+      "value": "Música · Trending",
       "image": "https://i.ytimg.com/vi/W069xaYzf2o/hqdefault.jpg",
       "app": "com.google.android.youtube.tv"
     },
     {
-      "subtitle": "IA · El Observatorio de la Universidad Colombiana",
-      "title": "¿Qué debe evaluar una universidad antes…",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZHVxSnUyMUJZSjBlN1BOOXFVOG5DTXFhUS00ckNDTjdBeEY2UTR5aFA1WXVMenE2cnlxREVVS2E1ZXdGdHBUOTZPN1NPR2NLYlhTZFBPaXFoc1BLVkVpSVllM2NmbTNiS3VBeHk1eS13bXU3Skduano0ckt4MHRONUFnQmc3TnRQNG5pQ3FVX3IxaVlxZktSRkFJeVFZaTdzdXNHaE90bDNfNmFtVWRiVUFsTkVIU2tlVXZmalVEd0k4cGM?oc=5",
+      "subtitle": "IA · CRHoy / Bloomberg Línea",
+      "title": "Claude Opus 5.5: más rápido",
+      "url": "https://crhoy.com/tecnologia/anthropic-lanza-claude-opus-5-5-un-modelo-de-ia-mas-barato-y-rapido/",
       "who": [
         "kike"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "IA · consultorsalud",
-      "title": "La IA permitió identificar cánceres de…",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbFNHVkF2ZWppMXF4bU1tampweHJuNl9jdVVOdlhhVVMweXlaSDVMZjA3cC1qMzhmQjNXRWpZT0ZYVVhzQ1FsVXNLbVVDZ2VZUTBTM0ZVU1lFbUxBWUpYNTRpOE1oQ3RaSS1WaU0wSUsweU4xWjFNNU9EVFlrV1RYdw?oc=5",
+      "subtitle": "IA · Enter.co",
+      "title": "Google invierte $40B en Anthropic",
+      "url": "https://www.enter.co/?p=578331",
       "who": [
         "kike"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "Mundo · DW.com",
-      "title": "Cómo el giro político de España puede r…",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONzFoMGtwOV9UY2xWNEhQUmpELW9lbkdLRUo5OVdJdnItc0FKaEJQdmNzb3gyMXBjV2oxR3lmcUFjam5PM3lvbjFwMlpHRkdaRGJDaFdlMlUybjJyU01YQUczSnkwT2dVb0pVY0gxVzdQam56Nk0zQklFcXpoTWk2bm81WHEtRlQ1ZVMtQmpGYlF3ZW1jR290M2VDV1NhV0lwTnpTV29POTF1VnUxSzlnOGlhM3BaUlMz0gG4AUFVX3lxTFBsUlZXanpNYU0wTnotRjdtYTZmUzQwTTRwOC0ySUpHN0RyR2dRUVhnR2xvYzdVX1NOX21wQ3YybEZ0RFpKOXpRLUZwdmRDUXFvN0lETFN1RG5ldGZxT0drYnAwdlZlOXRpMXV1MlpoV1cxd294V1E5eUF2MFFXem5aTjF4ZjAwVnduSmx5QlZEYVFKbUVpLW5wWlNodWQwQ1I4R0pjZzMxYzdTd1lUYnlzcWZDb0JhaE8?oc=5",
+      "subtitle": "Mundo · La Nación / La República",
+      "title": "Trump y Xi reducen tensiones",
+      "url": "https://www.lanacion.com.ar/agencias/trump-y-xi-hablan-por-telefono-sobre-comercio-taiwan-y-ucrania-nid24112025",
       "who": [
         "ehilin"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "Mundo · CAMBIO Colombia",
-      "title": "Planta de combustibles de Tolemaida: co…",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOQjR0Tk9zTFVSZEJHY0Fpb3hHamk5Yl81d0oyZFRiR1FSNzhac2VlNDIwNGdiWFM4RXpXS0xfblZSS1FnOEVuako3ZXFVbFhHUlQxMUttTlJaWkZYb24wV1ZBWTdhOFA2U1FkTXlOR0hqTG5lcjUyUlhwX2Myb2tOcGpZVXRCSTRBVjFYR0d0YXlsS01aR0F2TUU3Qm00Z0tuTldEaURGN1BxWm1BdV9TaWxmUkVhMC1rY3dCRzNnY0RVVzNsOFpmbW51SHJFUld2SUV5ZTQzOEtNY2Y2dURKU0RoeEU5VjNhOXc?oc=5",
+      "subtitle": "Mundo · El Peruano",
+      "title": "Tregua arancelaria EE.UU.-China",
+      "url": "https://elperuano.pe/noticia/295684-xi-jinping-y-trump-buscan-salida-a-guerra",
       "who": [
         "ehilin"
       ],
