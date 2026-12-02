@@ -1,9 +1,9 @@
 {
-  "fecha": "2026-12-01",
-  "fuente": "claude",
+  "fecha": "2026-12-02",
+  "fuente": "respaldo",
   "cards": [
     {
-      "title": "Preciosa, tu amor es mi brújula",
+      "title": "Te amo más que ayer y menos que mañana",
       "subtitle": "De tu esposo Enrique",
       "who": [
         "ehilin"
@@ -12,7 +12,7 @@
       "style": "note"
     },
     {
-      "title": "Mi excelencia atrae oportunidades",
+      "title": "Mis ideas cambian vidas",
       "subtitle": "Para ti, Kike, cada día",
       "who": [
         "kike"
@@ -22,56 +22,56 @@
     },
     {
       "subtitle": "Hoy en Netflix",
-      "title": "En diciembre llegaban las brisas",
-      "value": "Serie · Drama",
-      "image": "https://images.justwatch.com/poster/301021156/s332/en-diciembre-llegaban-las-brisas.jpg",
+      "title": "Dragon Ball Super: Beerus",
+      "value": "Serie · Animación",
+      "image": "https://images.justwatch.com/poster/354620109/s332/dragon-ball-super-beerus.jpg",
       "app": "com.netflix.ninja"
     },
     {
       "subtitle": "Hoy en Prime Video",
-      "title": "Rocky",
-      "value": "Película · Drama",
-      "image": "https://images.justwatch.com/poster/357729685/s332/rocky.jpg",
+      "title": "El Señor de los Anillos: Los Anillos de…",
+      "value": "Serie · Drama",
+      "image": "https://images.justwatch.com/poster/301085330/s332/el-senor-de-los-anillos.jpg",
       "app": "com.amazon.amazonvideo.livingroom"
     },
     {
       "subtitle": "Hoy en YouTube",
-      "title": "Vicente Fernández - Que de Raro",
-      "value": "Clásico de la música me…",
-      "image": "https://i.ytimg.com/vi/uRKWasvyikI/hqdefault.jpg",
+      "title": "Ryan Castro \"Richy\" & SOG - MODITA ANTI…",
+      "value": "Tendencia en Colombia",
+      "image": "https://i.ytimg.com/vi/W069xaYzf2o/hqdefault.jpg",
       "app": "com.google.android.youtube.tv"
     },
     {
-      "subtitle": "IA · La Razón",
-      "title": "Anthropic frena con seguridad",
-      "url": "https://www.larazon.es/tecnologia-consumo/inteligencia-artificial/anthropic-openai-freno-inteligencia-artificial-google-gemini-4-neon_202612016b0e93f4ff6fec29219f67fa.html",
+      "subtitle": "IA · El Observatorio de la Universidad Colombiana",
+      "title": "¿Qué debe evaluar una universidad antes…",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZHVxSnUyMUJZSjBlN1BOOXFVOG5DTXFhUS00ckNDTjdBeEY2UTR5aFA1WXVMenE2cnlxREVVS2E1ZXdGdHBUOTZPN1NPR2NLYlhTZFBPaXFoc1BLVkVpSVllM2NmbTNiS3VBeHk1eS13bXU3Skduano0ckt4MHRONUFnQmc3TnRQNG5pQ3FVX3IxaVlxZktSRkFJeVFZaTdzdXNHaE90bDNfNmFtVWRiVUFsTkVIU2tlVXZmalVEd0k4cGM?oc=5",
       "who": [
         "kike"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "IA · La Razón",
-      "title": "Google Gemini 4 Neon compite",
-      "url": "https://www.larazon.es/tecnologia-consumo/inteligencia-artificial/anthropic-openai-freno-inteligencia-artificial-google-gemini-4-neon_202612016b0e93f4ff6fec29219f67fa.html",
+      "subtitle": "IA · consultorsalud",
+      "title": "La IA permitió identificar cánceres de…",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbFNHVkF2ZWppMXF4bU1tampweHJuNl9jdVVOdlhhVVMweXlaSDVMZjA3cC1qMzhmQjNXRWpZT0ZYVVhzQ1FsVXNLbVVDZ2VZUTBTM0ZVU1lFbUxBWUpYNTRpOE1oQ3RaSS1WaU0wSUsweU4xWjFNNU9EVFlrV1RYdw?oc=5",
       "who": [
         "kike"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "Mundo · El Mundo",
-      "title": "Kim Jong-un viaja a China",
-      "url": "https://www.elmundo.es/internacional/2026/12/01/6b0e62a5e4d4d805058b45ab.html",
+      "subtitle": "Mundo · DW.com",
+      "title": "Cómo el giro político de España puede r…",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONzFoMGtwOV9UY2xWNEhQUmpELW9lbkdLRUo5OVdJdnItc0FKaEJQdmNzb3gyMXBjV2oxR3lmcUFjam5PM3lvbjFwMlpHRkdaRGJDaFdlMlUybjJyU01YQUczSnkwT2dVb0pVY0gxVzdQam56Nk0zQklFcXpoTWk2bm81WHEtRlQ1ZVMtQmpGYlF3ZW1jR290M2VDV1NhV0lwTnpTV29POTF1VnUxSzlnOGlhM3BaUlMz0gG4AUFVX3lxTFBsUlZXanpNYU0wTnotRjdtYTZmUzQwTTRwOC0ySUpHN0RyR2dRUVhnR2xvYzdVX1NOX21wQ3YybEZ0RFpKOXpRLUZwdmRDUXFvN0lETFN1RG5ldGZxT0drYnAwdlZlOXRpMXV1MlpoV1cxd294V1E5eUF2MFFXem5aTjF4ZjAwVnduSmx5QlZEYVFKbUVpLW5wWlNodWQwQ1I4R0pjZzMxYzdTd1lUYnlzcWZDb0JhaE8?oc=5",
       "who": [
         "ehilin"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "Mundo · Euronews",
-      "title": "Oposición israelí pacta gobierno",
-      "url": "https://es.euronews.com/2026/12/01/oposicion-israeli-sella-pacto-clave-para-formar-gobierno-desbancar-netanyahu-decadas",
+      "subtitle": "Mundo · CAMBIO Colombia",
+      "title": "Planta de combustibles de Tolemaida: co…",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOQjR0Tk9zTFVSZEJHY0Fpb3hHamk5Yl81d0oyZFRiR1FSNzhac2VlNDIwNGdiWFM4RXpXS0xfblZSS1FnOEVuako3ZXFVbFhHUlQxMUttTlJaWkZYb24wV1ZBWTdhOFA2U1FkTXlOR0hqTG5lcjUyUlhwX2Myb2tOcGpZVXRCSTRBVjFYR0d0YXlsS01aR0F2TUU3Qm00Z0tuTldEaURGN1BxWm1BdV9TaWxmUkVhMC1rY3dCRzNnY0RVVzNsOFpmbW51SHJFUld2SUV5ZTQzOEtNY2Y2dURKU0RoeEU5VjNhOXc?oc=5",
       "who": [
         "ehilin"
       ],
