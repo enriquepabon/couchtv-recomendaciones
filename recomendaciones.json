@@ -1,9 +1,9 @@
 {
-  "fecha": "2026-12-02",
+  "fecha": "2026-12-03",
   "fuente": "claude",
   "cards": [
     {
-      "title": "Te amo más que ayer y menos que mañana",
+      "title": "Preciosa, contigo cada momento es magia",
       "subtitle": "De tu esposo Enrique",
       "who": [
         "ehilin"
@@ -12,7 +12,7 @@
       "style": "note"
     },
     {
-      "title": "Hoy creo oportunidades sin medida",
+      "title": "Hoy creo oportunidades con mi talento",
       "subtitle": "Para ti, Kike, cada día",
       "who": [
         "kike"
@@ -22,56 +22,56 @@
     },
     {
       "subtitle": "Hoy en Netflix",
-      "title": "Dragon Ball Super: Beerus",
-      "value": "Serie · Animación",
-      "image": "https://images.justwatch.com/poster/354620109/s332/dragon-ball-super-beerus.jpg",
+      "title": "Al este del Edén",
+      "value": "Serie · Drama",
+      "image": "https://images.justwatch.com/poster/355131672/s332/al-este-del-eden.jpg",
       "app": "com.netflix.ninja"
     },
     {
       "subtitle": "Hoy en Prime Video",
-      "title": "El Señor de los Anillos: Los Anillos de…",
-      "value": "Serie · Drama",
-      "image": "https://images.justwatch.com/poster/301085330/s332/el-senor-de-los-anillos.jpg",
+      "title": "Blade Runner 2099",
+      "value": "Serie · Ciencia ficción",
+      "image": "https://images.justwatch.com/poster/347616853/s332/blade-runner-2099.jpg",
       "app": "com.amazon.amazonvideo.livingroom"
     },
     {
       "subtitle": "Hoy en YouTube",
-      "title": "Reggaeton tendencia Colombia",
-      "value": "Música · Trending",
-      "image": "https://i.ytimg.com/vi/W069xaYzf2o/hqdefault.jpg",
+      "title": "History of Grand Theft Auto",
+      "value": "Documental · Gaming",
+      "image": "https://i.ytimg.com/vi/poKPUS7pu5Y/hqdefault.jpg",
       "app": "com.google.android.youtube.tv"
     },
     {
-      "subtitle": "IA · CRHoy / Bloomberg Línea",
-      "title": "Claude Opus 5.5: más rápido",
-      "url": "https://crhoy.com/tecnologia/anthropic-lanza-claude-opus-5-5-un-modelo-de-ia-mas-barato-y-rapido/",
+      "subtitle": "IA · Encrypt",
+      "title": "Anthropic lanza Claude Opus 4.5",
+      "url": "https://decrypt.co/es/357294/openai-anthropic-lanzan-modelos-ia-competencia-software-empresarial",
       "who": [
         "kike"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "IA · Enter.co",
-      "title": "Google invierte $40B en Anthropic",
-      "url": "https://www.enter.co/?p=578331",
+      "subtitle": "IA · Blog Think Big",
+      "title": "Anthropic diseña sus propios chips",
+      "url": "https://blogthinkbig.com/mejor-ia-2026",
       "who": [
         "kike"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "Mundo · La Nación / La República",
-      "title": "Trump y Xi reducen tensiones",
-      "url": "https://www.lanacion.com.ar/agencias/trump-y-xi-hablan-por-telefono-sobre-comercio-taiwan-y-ucrania-nid24112025",
+      "subtitle": "Mundo · Noticias RCN",
+      "title": "Fuerte sismo en Alaska impacta mundo",
+      "url": "https://www.noticiasrcn.com/internacional/fuerte-sismo-en-alaska-estados-unidos-hoy-3-de-diciembre-de-2026-1088181",
       "who": [
         "ehilin"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "Mundo · El Peruano",
-      "title": "Tregua arancelaria EE.UU.-China",
-      "url": "https://elperuano.pe/noticia/295684-xi-jinping-y-trump-buscan-salida-a-guerra",
+      "subtitle": "Mundo · ANDI",
+      "title": "Colombia alerta sobre déficit fiscal si…",
+      "url": "https://colombiahoy.substack.com/p/colombia-hoy-miercoles-2-de-diciembre",
       "who": [
         "ehilin"
       ],

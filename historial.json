@@ -214,5 +214,25 @@
       "Trump y Xi reducen tensiones",
       "Tregua arancelaria EE.UU.-China"
     ]
+  },
+  {
+    "fecha": "2026-12-03",
+    "fuente": "claude",
+    "mensaje_ehilin": "Preciosa, contigo cada momento es magia",
+    "mensaje_kike": "Hoy creo oportunidades con mi talento",
+    "netflix": "Al este del Edén",
+    "netflix_por_que": "Serie dramática reciente (2026) con adaptación de la clásica novela, perfecta para pareja adulta",
+    "prime": "Blade Runner 2099",
+    "prime_por_que": "Estreno 2026, continuación de saga clásica, visualmente espectacular para el TV",
+    "youtube": "History of Grand Theft Auto",
+    "youtube_por_que": "Documental educativo sobre historia de videojuegos, entretenido y de calidad para ver en pareja",
+    "noticias_ia": [
+      "Anthropic lanza Claude Opus 4.5",
+      "Anthropic diseña sus propios chips"
+    ],
+    "noticias_mundo": [
+      "Fuerte sismo en Alaska impacta mundo",
+      "Colombia alerta sobre déficit fiscal si…"
+    ]
   }
 ]
