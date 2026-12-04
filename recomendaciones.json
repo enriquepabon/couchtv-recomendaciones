@@ -1,9 +1,9 @@
 {
-  "fecha": "2026-12-03",
+  "fecha": "2026-12-04",
   "fuente": "claude",
   "cards": [
     {
-      "title": "Preciosa, contigo cada momento es magia",
+      "title": "Preciosa, contigo cada día es un viaje",
       "subtitle": "De tu esposo Enrique",
       "who": [
         "ehilin"
@@ -12,7 +12,7 @@
       "style": "note"
     },
     {
-      "title": "Hoy creo oportunidades con mi talento",
+      "title": "Hoy creo oportunidades sin límites",
       "subtitle": "Para ti, Kike, cada día",
       "who": [
         "kike"
@@ -22,56 +22,56 @@
     },
     {
       "subtitle": "Hoy en Netflix",
-      "title": "Al este del Edén",
-      "value": "Serie · Drama",
-      "image": "https://images.justwatch.com/poster/355131672/s332/al-este-del-eden.jpg",
+      "title": "Un trabajo maldito",
+      "value": "Serie · Thriller",
+      "image": "https://images.justwatch.com/poster/347833685/s332/dead-end-job.jpg",
       "app": "com.netflix.ninja"
     },
     {
       "subtitle": "Hoy en Prime Video",
-      "title": "Blade Runner 2099",
-      "value": "Serie · Ciencia ficción",
-      "image": "https://images.justwatch.com/poster/347616853/s332/blade-runner-2099.jpg",
+      "title": "La Lista Final",
+      "value": "Serie · Acción",
+      "image": "https://images.justwatch.com/poster/317532028/s332/the-terminal-list.jpg",
       "app": "com.amazon.amazonvideo.livingroom"
     },
     {
       "subtitle": "Hoy en YouTube",
-      "title": "History of Grand Theft Auto",
-      "value": "Documental · Gaming",
-      "image": "https://i.ytimg.com/vi/poKPUS7pu5Y/hqdefault.jpg",
+      "title": "LNMLDM - Hades66",
+      "value": "Tendencia en Colombia",
+      "image": "https://i.ytimg.com/vi/hdpP_cEts5c/hqdefault.jpg",
       "app": "com.google.android.youtube.tv"
     },
     {
-      "subtitle": "IA · Encrypt",
-      "title": "Anthropic lanza Claude Opus 4.5",
-      "url": "https://decrypt.co/es/357294/openai-anthropic-lanzan-modelos-ia-competencia-software-empresarial",
+      "subtitle": "IA · Claude.com",
+      "title": "Anthropic lanza Claude Ship",
+      "url": "https://claude.com/resources/articles/introducing-claude-ship",
       "who": [
         "kike"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "IA · Blog Think Big",
-      "title": "Anthropic diseña sus propios chips",
-      "url": "https://blogthinkbig.com/mejor-ia-2026",
+      "subtitle": "IA · Notimerica",
+      "title": "Salesforce crea modelo IA de voz",
+      "url": "https://www.notimerica.com/ciencia-tecnologia/noticia-salesforce-lanza-modelo-ia-voz-agentico-pesos-abiertos-dedicado-atencion-cliente-otras-tareas-20261204104905.html",
       "who": [
         "kike"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "Mundo · Noticias RCN",
-      "title": "Fuerte sismo en Alaska impacta mundo",
-      "url": "https://www.noticiasrcn.com/internacional/fuerte-sismo-en-alaska-estados-unidos-hoy-3-de-diciembre-de-2026-1088181",
+      "subtitle": "Mundo · CNN Español",
+      "title": "CEO Nvidia testifica ante Senado",
+      "url": "https://abc17news.com/cnn-spanish/2026/12/04/las-5-cosas-que-debes-saber-este-4-de-diciembre/",
       "who": [
         "ehilin"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "Mundo · ANDI",
-      "title": "Colombia alerta sobre déficit fiscal si…",
-      "url": "https://colombiahoy.substack.com/p/colombia-hoy-miercoles-2-de-diciembre",
+      "subtitle": "Mundo · CNN Español",
+      "title": "Edmundo González regresa a Venezuela",
+      "url": "https://abc17news.com/cnn-spanish/2026/12/04/las-5-cosas-que-debes-saber-este-4-de-diciembre/",
       "who": [
         "ehilin"
       ],

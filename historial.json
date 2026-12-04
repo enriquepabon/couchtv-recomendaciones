@@ -234,5 +234,25 @@
       "Fuerte sismo en Alaska impacta mundo",
       "Colombia alerta sobre déficit fiscal si…"
     ]
+  },
+  {
+    "fecha": "2026-12-04",
+    "fuente": "claude",
+    "mensaje_ehilin": "Preciosa, contigo cada día es un viaje",
+    "mensaje_kike": "Hoy creo oportunidades sin límites",
+    "netflix": "Un trabajo maldito",
+    "netflix_por_que": "Thriller de Suspenso reciente (2026) sobre un joven que acepta trabajos misteriosos que se vuelven pesadilla. Perfecta para ver en pareja.",
+    "prime": "La Lista Final",
+    "prime_por_que": "Thriller de venganza con Chris Pratt. Serie de acción intensa, 2022, bien valorada. Ideal para adultos en la sala.",
+    "youtube": "LNMLDM - Hades66",
+    "youtube_por_que": "Video musical número 1 en tendencias de Colombia. Música actual en la plataforma. Vale la pena en el TV.",
+    "noticias_ia": [
+      "Anthropic lanza Claude Ship",
+      "Salesforce crea modelo IA de voz"
+    ],
+    "noticias_mundo": [
+      "CEO Nvidia testifica ante Senado",
+      "Edmundo González regresa a Venezuela"
+    ]
   }
 ]
