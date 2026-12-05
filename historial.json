@@ -254,5 +254,23 @@
       "CEO Nvidia testifica ante Senado",
       "Edmundo González regresa a Venezuela"
     ]
+  },
+  {
+    "fecha": "2026-12-05",
+    "fuente": "claude",
+    "mensaje_ehilin": "Preciosa, contigo brindo por hoy",
+    "mensaje_kike": "Hoy creo oportunidades sin pausa",
+    "prime": "Mufasa: El Rey León",
+    "prime_por_que": "Espectacular visualmente para ver en TV, entretenimiento de calidad para toda la pareja sin contenido pesado",
+    "youtube": "Karol G en el Campín - Bogotá",
+    "youtube_por_que": "Artista colombiana en tendencia, música en vivo de calidad que se disfruta en TV",
+    "noticias_ia": [
+      "Anthropic frena Claude para seguridad",
+      "OpenAI propone límites para la IA"
+    ],
+    "noticias_mundo": [
+      "Ataque a mina en Pakistán deja 5 muertos",
+      "Texas ejecuta a Nidal Hasan"
+    ]
   }
 ]

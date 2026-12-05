@@ -1,9 +1,9 @@
 {
-  "fecha": "2026-12-04",
+  "fecha": "2026-12-05",
   "fuente": "claude",
   "cards": [
     {
-      "title": "Preciosa, contigo cada día es un viaje",
+      "title": "Preciosa, contigo brindo por hoy",
       "subtitle": "De tu esposo Enrique",
       "who": [
         "ehilin"
@@ -12,7 +12,7 @@
       "style": "note"
     },
     {
-      "title": "Hoy creo oportunidades sin límites",
+      "title": "Hoy creo oportunidades sin pausa",
       "subtitle": "Para ti, Kike, cada día",
       "who": [
         "kike"
@@ -29,49 +29,49 @@
     },
     {
       "subtitle": "Hoy en Prime Video",
-      "title": "La Lista Final",
-      "value": "Serie · Acción",
-      "image": "https://images.justwatch.com/poster/317532028/s332/the-terminal-list.jpg",
+      "title": "Mufasa: El Rey León",
+      "value": "Película · Aventura",
+      "image": "https://images.justwatch.com/poster/307982584/s332/mufasa-el-rey-leon.jpg",
       "app": "com.amazon.amazonvideo.livingroom"
     },
     {
       "subtitle": "Hoy en YouTube",
-      "title": "LNMLDM - Hades66",
-      "value": "Tendencia en Colombia",
+      "title": "Karol G en el Campín - Bogotá",
+      "value": "Concierto en vivo",
       "image": "https://i.ytimg.com/vi/hdpP_cEts5c/hqdefault.jpg",
       "app": "com.google.android.youtube.tv"
     },
     {
-      "subtitle": "IA · Claude.com",
-      "title": "Anthropic lanza Claude Ship",
-      "url": "https://claude.com/resources/articles/introducing-claude-ship",
+      "subtitle": "IA · Meteoraweb",
+      "title": "Anthropic frena Claude para seguridad",
+      "url": "https://meteoraweb.com/es/news/openai-y-anthropic-quieren-frenar-la-ia-pero-sus-propuestas-no-son-iguales",
       "who": [
         "kike"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "IA · Notimerica",
-      "title": "Salesforce crea modelo IA de voz",
-      "url": "https://www.notimerica.com/ciencia-tecnologia/noticia-salesforce-lanza-modelo-ia-voz-agentico-pesos-abiertos-dedicado-atencion-cliente-otras-tareas-20261204104905.html",
+      "subtitle": "IA · Arcadig Hub",
+      "title": "OpenAI propone límites para la IA",
+      "url": "https://arcadighub.com/blog/ia-al-dia-01-diciembre-2026",
       "who": [
         "kike"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "Mundo · CNN Español",
-      "title": "CEO Nvidia testifica ante Senado",
-      "url": "https://abc17news.com/cnn-spanish/2026/12/04/las-5-cosas-que-debes-saber-este-4-de-diciembre/",
+      "subtitle": "Mundo · El Mundo",
+      "title": "Ataque a mina en Pakistán deja 5 muertos",
+      "url": "https://www.elmundo.es/internacional/2026/12/05/6b13ca43e4d4d85b168b4573.html",
       "who": [
         "ehilin"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "Mundo · CNN Español",
-      "title": "Edmundo González regresa a Venezuela",
-      "url": "https://abc17news.com/cnn-spanish/2026/12/04/las-5-cosas-que-debes-saber-este-4-de-diciembre/",
+      "subtitle": "Mundo · Infobae",
+      "title": "Texas ejecuta a Nidal Hasan",
+      "url": "https://www.infobae.com/america/agencias/2026/12/05/temas-del-dia-de-internacional-del-sabado-5-de-diciembre-de-2026-1200-gmt/",
       "who": [
         "ehilin"
       ],
