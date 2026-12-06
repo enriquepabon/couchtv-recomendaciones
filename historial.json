@@ -272,5 +272,23 @@
       "Ataque a mina en Pakistán deja 5 muertos",
       "Texas ejecuta a Nidal Hasan"
     ]
+  },
+  {
+    "fecha": "2026-12-06",
+    "fuente": "claude",
+    "mensaje_ehilin": "Preciosa, mi amor, siempre contigo",
+    "mensaje_kike": "Construyo abundancia cada momento",
+    "netflix": "En diciembre llegaban las brisas",
+    "netflix_por_que": "Serie colombiana ambientada en Barranquilla de los 50s",
+    "youtube": "Spider-Man Beyond Spider-Verse",
+    "youtube_por_que": "Tráiler oficial en tendencia #2 de Colombia",
+    "noticias_ia": [
+      "Anthropic halló fallas en cifrado",
+      "IA resuelve problemas de matemática"
+    ],
+    "noticias_mundo": [
+      "Israel mata jefe militar de Hamas",
+      "Tensión en Líbano tras protestas"
+    ]
   }
 ]

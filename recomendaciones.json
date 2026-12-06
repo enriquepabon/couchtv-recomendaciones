@@ -1,9 +1,9 @@
 {
-  "fecha": "2026-12-05",
+  "fecha": "2026-12-06",
   "fuente": "claude",
   "cards": [
     {
-      "title": "Preciosa, contigo brindo por hoy",
+      "title": "Preciosa, mi amor, siempre contigo",
       "subtitle": "De tu esposo Enrique",
       "who": [
         "ehilin"
@@ -12,7 +12,7 @@
       "style": "note"
     },
     {
-      "title": "Hoy creo oportunidades sin pausa",
+      "title": "Construyo abundancia cada momento",
       "subtitle": "Para ti, Kike, cada día",
       "who": [
         "kike"
@@ -22,9 +22,9 @@
     },
     {
       "subtitle": "Hoy en Netflix",
-      "title": "Un trabajo maldito",
-      "value": "Serie · Thriller",
-      "image": "https://images.justwatch.com/poster/347833685/s332/dead-end-job.jpg",
+      "title": "En diciembre llegaban las brisas",
+      "value": "Serie · Drama",
+      "image": "https://occ-0-2430-2433.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRTZbj0lvy4-p3DFAcJ_QoXoIujbfjedgs7hOjpKpqH5A87DcC5KD9feoEZ_vX2RhucFmfawifOZ0KjOpAxD3TQxLP8oCXhIFK3AAa4dluJ_nTAlNfuUSj5RIg.jpg",
       "app": "com.netflix.ninja"
     },
     {
@@ -36,33 +36,33 @@
     },
     {
       "subtitle": "Hoy en YouTube",
-      "title": "Karol G en el Campín - Bogotá",
-      "value": "Concierto en vivo",
-      "image": "https://i.ytimg.com/vi/hdpP_cEts5c/hqdefault.jpg",
+      "title": "Spider-Man Beyond Spider-Verse",
+      "value": "Tráiler en tendencia",
+      "image": "https://i.ytimg.com/vi/gY3f6E82aw4/hqdefault.jpg",
       "app": "com.google.android.youtube.tv"
     },
     {
-      "subtitle": "IA · Meteoraweb",
-      "title": "Anthropic frena Claude para seguridad",
-      "url": "https://meteoraweb.com/es/news/openai-y-anthropic-quieren-frenar-la-ia-pero-sus-propuestas-no-son-iguales",
+      "subtitle": "IA · Democracy Now!",
+      "title": "Anthropic halló fallas en cifrado",
+      "url": "https://www.democracynow.org/es/2026/12/1/titulares/anthropic_says_unreleased_model_found_flaws_in_next_generation_encryption_standards",
       "who": [
         "kike"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "IA · Arcadig Hub",
-      "title": "OpenAI propone límites para la IA",
-      "url": "https://arcadighub.com/blog/ia-al-dia-01-diciembre-2026",
+      "subtitle": "IA · Democracy Now!",
+      "title": "IA resuelve problemas de matemática",
+      "url": "https://www.democracynow.org/es/2026/12/1/titulares/anthropic_says_unreleased_model_found_flaws_in_next_generation_encryption_standards",
       "who": [
         "kike"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "Mundo · El Mundo",
-      "title": "Ataque a mina en Pakistán deja 5 muertos",
-      "url": "https://www.elmundo.es/internacional/2026/12/05/6b13ca43e4d4d85b168b4573.html",
+      "subtitle": "Mundo · EFE",
+      "title": "Israel mata jefe militar de Hamas",
+      "url": "https://efe.com/mundo/2026-12-06/israel-mata-lider-brazo-armado-hamas-ataque-gaza/",
       "who": [
         "ehilin"
       ],
@@ -70,8 +70,8 @@
     },
     {
       "subtitle": "Mundo · Infobae",
-      "title": "Texas ejecuta a Nidal Hasan",
-      "url": "https://www.infobae.com/america/agencias/2026/12/05/temas-del-dia-de-internacional-del-sabado-5-de-diciembre-de-2026-1200-gmt/",
+      "title": "Tensión en Líbano tras protestas",
+      "url": "https://www.infobae.com/america/mundo/2026/12/06/tension-en-libano-tras-cinco-dias-de-violentas-protestas-el-gobierno-pidio-frenar-la-escalada-y-hezbollah-prometio-no-parar/",
       "who": [
         "ehilin"
       ],
