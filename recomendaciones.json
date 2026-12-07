@@ -1,9 +1,9 @@
 {
-  "fecha": "2026-12-06",
+  "fecha": "2026-12-07",
   "fuente": "claude",
   "cards": [
     {
-      "title": "Preciosa, mi amor, siempre contigo",
+      "title": "Preciosa, contigo cada día crece mi amor",
       "subtitle": "De tu esposo Enrique",
       "who": [
         "ehilin"
@@ -12,7 +12,7 @@
       "style": "note"
     },
     {
-      "title": "Construyo abundancia cada momento",
+      "title": "Hoy creo oportunidades sin límites",
       "subtitle": "Para ti, Kike, cada día",
       "who": [
         "kike"
@@ -22,9 +22,9 @@
     },
     {
       "subtitle": "Hoy en Netflix",
-      "title": "En diciembre llegaban las brisas",
-      "value": "Serie · Drama",
-      "image": "https://occ-0-2430-2433.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRTZbj0lvy4-p3DFAcJ_QoXoIujbfjedgs7hOjpKpqH5A87DcC5KD9feoEZ_vX2RhucFmfawifOZ0KjOpAxD3TQxLP8oCXhIFK3AAa4dluJ_nTAlNfuUSj5RIg.jpg",
+      "title": "Tú, yo y la Toscana",
+      "value": "Película · Romántica",
+      "image": "https://pics.filmaffinity.com/you_me_tuscany-173226866-mmed.jpg",
       "app": "com.netflix.ninja"
     },
     {
@@ -36,42 +36,42 @@
     },
     {
       "subtitle": "Hoy en YouTube",
-      "title": "Spider-Man Beyond Spider-Verse",
-      "value": "Tráiler en tendencia",
-      "image": "https://i.ytimg.com/vi/gY3f6E82aw4/hqdefault.jpg",
+      "title": "La Suerte Está Echada",
+      "value": "Música · Tendencia",
+      "image": "https://i.ytimg.com/vi/n1-SzJC-erM/hqdefault.jpg",
       "app": "com.google.android.youtube.tv"
     },
     {
-      "subtitle": "IA · Democracy Now!",
-      "title": "Anthropic halló fallas en cifrado",
-      "url": "https://www.democracynow.org/es/2026/12/1/titulares/anthropic_says_unreleased_model_found_flaws_in_next_generation_encryption_standards",
+      "subtitle": "IA · Google Blog",
+      "title": "Gemini 4 Live responde 3x más rápido",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
       "who": [
         "kike"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "IA · Democracy Now!",
-      "title": "IA resuelve problemas de matemática",
-      "url": "https://www.democracynow.org/es/2026/12/1/titulares/anthropic_says_unreleased_model_found_flaws_in_next_generation_encryption_standards",
+      "subtitle": "IA · OpenAI",
+      "title": "OpenAI acuerda con California para Chat…",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
       "who": [
         "kike"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "Mundo · EFE",
-      "title": "Israel mata jefe militar de Hamas",
-      "url": "https://efe.com/mundo/2026-12-06/israel-mata-lider-brazo-armado-hamas-ataque-gaza/",
+      "subtitle": "Mundo · Reuters",
+      "title": "Kim Jong Un concluye visita a China en…",
+      "url": "https://www.reuters.com/world/china/north-korean-leader-kim-visits-tianjin-china-kcna-reports-2026-12-02/",
       "who": [
         "ehilin"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "Mundo · Infobae",
-      "title": "Tensión en Líbano tras protestas",
-      "url": "https://www.infobae.com/america/mundo/2026/12/06/tension-en-libano-tras-cinco-dias-de-violentas-protestas-el-gobierno-pidio-frenar-la-escalada-y-hezbollah-prometio-no-parar/",
+      "subtitle": "Mundo · CNN",
+      "title": "Rusia difunde llamada que UK y Francia…",
+      "url": "https://cnnespanol.cnn.com/2026/12/04/mundo/rusia-llamada-telefonica-reino-unido-francia-trax",
       "who": [
         "ehilin"
       ],

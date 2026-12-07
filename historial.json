@@ -290,5 +290,23 @@
       "Israel mata jefe militar de Hamas",
       "Tensión en Líbano tras protestas"
     ]
+  },
+  {
+    "fecha": "2026-12-07",
+    "fuente": "claude",
+    "mensaje_ehilin": "Preciosa, contigo cada día crece mi amor",
+    "mensaje_kike": "Hoy creo oportunidades sin límites",
+    "netflix": "Tú, yo y la Toscana",
+    "netflix_por_que": "Estreno hoy, romance en Toscana con Halle Bailey y Regé-Jean Page para cerrar el año",
+    "youtube": "La Suerte Está Echada",
+    "youtube_por_que": "Diomedes Díaz e Iván Zuleta, música de banda al #1 en Colombia hoy",
+    "noticias_ia": [
+      "Gemini 4 Live responde 3x más rápido",
+      "OpenAI acuerda con California para Chat…"
+    ],
+    "noticias_mundo": [
+      "Kim Jong Un concluye visita a China en…",
+      "Rusia difunde llamada que UK y Francia…"
+    ]
   }
 ]
