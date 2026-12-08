@@ -308,5 +308,23 @@
       "Kim Jong Un concluye visita a China en…",
       "Rusia difunde llamada que UK y Francia…"
     ]
+  },
+  {
+    "fecha": "2026-12-08",
+    "fuente": "claude",
+    "mensaje_ehilin": "Preciosa, contigo cada noche es un viaje",
+    "mensaje_kike": "Hoy multiplico mi talento con decisión",
+    "prime": "The Boys",
+    "prime_por_que": "Acción, humor negro y drama que engancha; temporada reciente con giros inesperados, ideal para ver en pareja",
+    "youtube": "Karol G - Mañana será bonito (en vivo)",
+    "youtube_por_que": "Presentación en vivo de la artista colombiana más escuchada; música calidad, energía y conexión con el público",
+    "noticias_ia": [
+      "Claude Opus 5.5 lidera benchmarks de IA…",
+      "Anthropic recluta ejecutivos antes de s…"
+    ],
+    "noticias_mundo": [
+      "Negociaciones de paz avanzan en Oriente…",
+      "Glaciares antárticos rompen récord de r…"
+    ]
   }
 ]
