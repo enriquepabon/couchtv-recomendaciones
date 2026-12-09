@@ -326,5 +326,25 @@
       "Negociaciones de paz avanzan en Oriente…",
       "Glaciares antárticos rompen récord de r…"
     ]
+  },
+  {
+    "fecha": "2026-12-09",
+    "fuente": "claude",
+    "mensaje_ehilin": "Preciosa, con tu amor brindo siempre",
+    "mensaje_kike": "Hoy creo soluciones sin medida",
+    "netflix": "La ley de Alicia P2",
+    "netflix_por_que": "Se estrena hoy la parte 2 de esta exitosa serie mexicana de drama legal",
+    "prime": "Maxton Hall · T3 Final",
+    "prime_por_que": "La serie juvenil más popular regresa con la temporada final hoy",
+    "youtube": "Ryan Castro - EL TITI ft. SOG",
+    "youtube_por_que": "Reggaeton trending en Colombia hoy, ideal para disfrutar en familia",
+    "noticias_ia": [
+      "Claude sigue disponible",
+      "Claude lidera 26% I+D Anthropic"
+    ],
+    "noticias_mundo": [
+      "AfD gana en Sajonia-Anhalt",
+      "AOC se postula al Senado"
+    ]
   }
 ]

@@ -1,9 +1,9 @@
 {
-  "fecha": "2026-12-08",
+  "fecha": "2026-12-09",
   "fuente": "claude",
   "cards": [
     {
-      "title": "Preciosa, contigo cada noche es un viaje",
+      "title": "Preciosa, con tu amor brindo siempre",
       "subtitle": "De tu esposo Enrique",
       "who": [
         "ehilin"
@@ -12,7 +12,7 @@
       "style": "note"
     },
     {
-      "title": "Hoy multiplico mi talento con decisión",
+      "title": "Hoy creo soluciones sin medida",
       "subtitle": "Para ti, Kike, cada día",
       "who": [
         "kike"
@@ -22,56 +22,56 @@
     },
     {
       "subtitle": "Hoy en Netflix",
-      "title": "Tú, yo y la Toscana",
-      "value": "Película · Romántica",
-      "image": "https://pics.filmaffinity.com/you_me_tuscany-173226866-mmed.jpg",
+      "title": "La ley de Alicia P2",
+      "value": "Serie · Drama",
+      "image": "https://occ-0-2433-2430.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQwokVvdH4sDyH-pE0qtIebS41CsOsDqP7La8OICniVc-GPJ3k1OE4_JfnDhzR7nIqEeNKuFN7xSjhqNT_FTt5iVKKJUfaVuawnM.webp",
       "app": "com.netflix.ninja"
     },
     {
       "subtitle": "Hoy en Prime Video",
-      "title": "The Boys",
-      "value": "Serie · Acción",
-      "image": "https://images.justwatch.com/poster/307350362/s332/the-boys.jpg",
+      "title": "Maxton Hall · T3 Final",
+      "value": "Serie · Romance",
+      "image": "https://m.media-amazon.com/images/S/pv-target-images/f38347c4cdae39ee0d5b2ec24fcc491aa9df7b8bfda5b88d6c05577ec40cab4c.jpg",
       "app": "com.amazon.amazonvideo.livingroom"
     },
     {
       "subtitle": "Hoy en YouTube",
-      "title": "Karol G - Mañana será bonito (en vivo)",
-      "value": "Tendencia en Colombia",
-      "image": "https://i.ytimg.com/vi/H50ZVIQJ3TQ/hqdefault.jpg",
+      "title": "Ryan Castro - EL TITI ft. SOG",
+      "value": "Música Oficial",
+      "image": "https://i.ytimg.com/vi/f7CGykdr44I/hqdefault.jpg",
       "app": "com.google.android.youtube.tv"
     },
     {
-      "subtitle": "IA · Bloomberg Línea",
-      "title": "Claude Opus 5.5 lidera benchmarks de IA…",
-      "url": "https://www.bloomberglinea.com/negocios/anthropic-lanza-claude-opus-5-un-modelo-de-ia-mas-rentable-para-tareas-cotidianas/",
+      "subtitle": "IA · Cadena 3",
+      "title": "Claude sigue disponible",
+      "url": "https://www.cadena3.com/noticia/tecnologia/microsoft-google-y-amazon-aseguran-que-claude-de-anthropic-sigue-disponible-para-clientes_526759",
       "who": [
         "kike"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "IA · Yahoo Finance",
-      "title": "Anthropic recluta ejecutivos antes de s…",
-      "url": "https://finance.yahoo.com/news/anthropic-debuts-flagship-claude-opus-48-ai-model-as-ipo-race-with-openai-heats-up-170000527.html",
+      "subtitle": "IA · Unidigitalok",
+      "title": "Claude lidera 26% I+D Anthropic",
+      "url": "https://www.facebook.com/Unidigitalok/posts/-la-ia-ya-est%C3%A1-ayudando-a-construir-a-la-pr%C3%B3xima-iaanthropic-revel%C3%B3-un-dato-que-/1589973303151121/",
       "who": [
         "kike"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "Mundo · Euronews",
-      "title": "Negociaciones de paz avanzan en Oriente…",
-      "url": "https://es.euronews.com/2026/12/02",
+      "subtitle": "Mundo · CNN",
+      "title": "AfD gana en Sajonia-Anhalt",
+      "url": "https://cnnespanol.cnn.com/2026/12/09/mundo/5-cosas-9-diciembre-orix",
       "who": [
         "ehilin"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "Mundo · Agencia EFE",
-      "title": "Glaciares antárticos rompen récord de r…",
-      "url": "https://gestion.pe/autor/agencia-efe/15/",
+      "subtitle": "Mundo · CNN",
+      "title": "AOC se postula al Senado",
+      "url": "https://cnnespanol.cnn.com/2026/12/09/mundo/5-cosas-9-diciembre-orix",
       "who": [
         "ehilin"
       ],
