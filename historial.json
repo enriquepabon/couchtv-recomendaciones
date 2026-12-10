@@ -346,5 +346,21 @@
       "AfD gana en Sajonia-Anhalt",
       "AOC se postula al Senado"
     ]
+  },
+  {
+    "fecha": "2026-12-10",
+    "fuente": "claude",
+    "mensaje_ehilin": "Preciosa, mi alma, siempre vuelvo a ti",
+    "mensaje_kike": "Hoy construyo éxito con mi poder",
+    "youtube": "Ryan Castro - Modita Antigua",
+    "youtube_por_que": "Reggaeton hit trending en Colombia. Ritmo pegajoso para cerrar el día.",
+    "noticias_ia": [
+      "Anthropic integra Asana, Slack y Canva",
+      "Anthropic retrasa 6 semanas nueva IA"
+    ],
+    "noticias_mundo": [
+      "Netanyahu a punto de irse, Eisenkot for…",
+      "Pakistán acusa India por atentado en Re…"
+    ]
   }
 ]
