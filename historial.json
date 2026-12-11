@@ -362,5 +362,23 @@
       "Netanyahu a punto de irse, Eisenkot for…",
       "Pakistán acusa India por atentado en Re…"
     ]
+  },
+  {
+    "fecha": "2026-12-11",
+    "fuente": "claude",
+    "mensaje_ehilin": "Preciosa, mi destino es volver a ti",
+    "mensaje_kike": "Hoy fabrico oportunidades sin límite",
+    "netflix": "Un mal día",
+    "netflix_por_que": "Cameron Diaz en una comedia de acción sobre una madre en un día caótico; excelente para pareja adulta, entretenida y ligera para cerrar la noche.",
+    "youtube": "Karol G - Bby Wow (Oficial)",
+    "youtube_por_que": "Número 1 global en Spotify; videoclip profesional de artista colombiana en su mejor momento, perfecto para ver en TV con calidad.",
+    "noticias_ia": [
+      "OpenAI lanza GPT 5.2",
+      "Google presenta Gemini glasses a $395"
+    ],
+    "noticias_mundo": [
+      "Time anuncia Persona del Año 2026",
+      "Parlamento Europeo cita a TikTok"
+    ]
   }
 ]

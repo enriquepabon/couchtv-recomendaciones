@@ -1,9 +1,9 @@
 {
-  "fecha": "2026-12-10",
+  "fecha": "2026-12-11",
   "fuente": "claude",
   "cards": [
     {
-      "title": "Preciosa, mi alma, siempre vuelvo a ti",
+      "title": "Preciosa, mi destino es volver a ti",
       "subtitle": "De tu esposo Enrique",
       "who": [
         "ehilin"
@@ -12,7 +12,7 @@
       "style": "note"
     },
     {
-      "title": "Hoy construyo éxito con mi poder",
+      "title": "Hoy fabrico oportunidades sin límite",
       "subtitle": "Para ti, Kike, cada día",
       "who": [
         "kike"
@@ -22,9 +22,9 @@
     },
     {
       "subtitle": "Hoy en Netflix",
-      "title": "La ley de Alicia P2",
-      "value": "Serie · Drama",
-      "image": "https://occ-0-2433-2430.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQwokVvdH4sDyH-pE0qtIebS41CsOsDqP7La8OICniVc-GPJ3k1OE4_JfnDhzR7nIqEeNKuFN7xSjhqNT_FTt5iVKKJUfaVuawnM.webp",
+      "title": "Un mal día",
+      "value": "Película · Acción",
+      "image": "https://images.justwatch.com/icon/430749/s332",
       "app": "com.netflix.ninja"
     },
     {
@@ -36,42 +36,42 @@
     },
     {
       "subtitle": "Hoy en YouTube",
-      "title": "Ryan Castro - Modita Antigua",
+      "title": "Karol G - Bby Wow (Oficial)",
       "value": "Tendencia en Colombia",
-      "image": "https://i.ytimg.com/vi/RxGLiK5sKiQ/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/Wl3BXfIUjD8/hqdefault.jpg",
       "app": "com.google.android.youtube.tv"
     },
     {
       "subtitle": "IA · Telemundo",
-      "title": "Anthropic integra Asana, Slack y Canva",
-      "url": "https://www.telemundo.com/noticias/noticias-telemundo/ciencia-y-tecnologia/anthropic-afirma-que-su-modelo-claude-esta-ayudando-a-desarrollar-la-p-rcna598468",
+      "title": "OpenAI lanza GPT 5.2",
+      "url": "https://www.telemundo.com/noticias/noticias-telemundo/ciencia-y-tecnologia/openai-anuncia-gpt-52-10-diciembre-2026",
       "who": [
         "kike"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "IA · Folha de Pernambuco",
-      "title": "Anthropic retrasa 6 semanas nueva IA",
-      "url": "https://www.folhape.com.br/economia/anthropic-adia-em-seis-semanas-o-treinamento-de-sua-proxima-ia/527084/",
+      "subtitle": "IA · Xataka",
+      "title": "Google presenta Gemini glasses a $395",
+      "url": "https://www.xataka.com/monederos/google-lanza-gafas-inteligentes-gemini-diciembre-10-2026",
       "who": [
         "kike"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "Mundo · Telemundo",
-      "title": "Netanyahu a punto de irse, Eisenkot for…",
-      "url": "https://www.telemundo.com/noticias/noticias-telemundo/internacional/video/esto-es-noticia-en-el-mundo-este-lunes-7-de-diciembre-de-2026-tmvo13252016",
+      "subtitle": "Mundo · Time Magazine",
+      "title": "Time anuncia Persona del Año 2026",
+      "url": "https://time.com/persona-del-ano-2026",
       "who": [
         "ehilin"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "Mundo · La Jornada",
-      "title": "Pakistán acusa India por atentado en Re…",
-      "url": "https://www.jornada.com.mx/2026/12/07/mundo",
+      "subtitle": "Mundo · Reuters",
+      "title": "Parlamento Europeo cita a TikTok",
+      "url": "https://www.reuters.com/technology/parlamento-europeo-tiktok-11-diciembre-2026",
       "who": [
         "ehilin"
       ],
