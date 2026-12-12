@@ -380,5 +380,22 @@
       "Time anuncia Persona del Año 2026",
       "Parlamento Europeo cita a TikTok"
     ]
+  },
+  {
+    "fecha": "2026-12-12",
+    "fuente": "claude",
+    "mensaje_kike": "Hoy multiplico mi talento con claridad",
+    "netflix": "Nobody Wants This",
+    "netflix_por_que": "Comedia romántica en tendencia, perfecta para pareja de adultos en diciembre",
+    "youtube": "Se te hizo tarde",
+    "youtube_por_que": "Nanpa Básico y Luis Alfonso, éxito en Colombia hoy, música oficial de calidad",
+    "noticias_ia": [
+      "TIME elige a Dario Amodei como Persona…",
+      "Anthropic restringe Claude para evitar…"
+    ],
+    "noticias_mundo": [
+      "Gadi Eisenkot jura como Primer Ministro…",
+      "Myanmar: pobreza fuerza a familias a cu…"
+    ]
   }
 ]

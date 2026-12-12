@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-11",
+  "fecha": "2026-12-12",
   "fuente": "claude",
   "cards": [
     {
@@ -12,7 +12,7 @@
       "style": "note"
     },
     {
-      "title": "Hoy fabrico oportunidades sin límite",
+      "title": "Hoy multiplico mi talento con claridad",
       "subtitle": "Para ti, Kike, cada día",
       "who": [
         "kike"
@@ -22,9 +22,9 @@
     },
     {
       "subtitle": "Hoy en Netflix",
-      "title": "Un mal día",
-      "value": "Película · Acción",
-      "image": "https://images.justwatch.com/icon/430749/s332",
+      "title": "Nobody Wants This",
+      "value": "Serie · Comedia románti…",
+      "image": "https://images.justwatch.com/poster/307521457/s332/nobody-wants-this.jpg",
       "app": "com.netflix.ninja"
     },
     {
@@ -36,42 +36,42 @@
     },
     {
       "subtitle": "Hoy en YouTube",
-      "title": "Karol G - Bby Wow (Oficial)",
-      "value": "Tendencia en Colombia",
-      "image": "https://i.ytimg.com/vi/Wl3BXfIUjD8/hqdefault.jpg",
+      "title": "Se te hizo tarde",
+      "value": "Música en tendencia",
+      "image": "https://i.ytimg.com/vi/oiM2m8H3iOk/hqdefault.jpg",
       "app": "com.google.android.youtube.tv"
     },
     {
-      "subtitle": "IA · Telemundo",
-      "title": "OpenAI lanza GPT 5.2",
-      "url": "https://www.telemundo.com/noticias/noticias-telemundo/ciencia-y-tecnologia/openai-anuncia-gpt-52-10-diciembre-2026",
+      "subtitle": "IA · Euronews",
+      "title": "TIME elige a Dario Amodei como Persona…",
+      "url": "https://es.euronews.com/2026/12/10/time-nombra-a-dario-amodei-ceo-de-anthropic-persona-del-ano-2026",
       "who": [
         "kike"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "IA · Xataka",
-      "title": "Google presenta Gemini glasses a $395",
-      "url": "https://www.xataka.com/monederos/google-lanza-gafas-inteligentes-gemini-diciembre-10-2026",
+      "subtitle": "IA · Anthropic",
+      "title": "Anthropic restringe Claude para evitar…",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
       "who": [
         "kike"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "Mundo · Time Magazine",
-      "title": "Time anuncia Persona del Año 2026",
-      "url": "https://time.com/persona-del-ano-2026",
+      "subtitle": "Mundo · Democracy Now",
+      "title": "Gadi Eisenkot jura como Primer Ministro…",
+      "url": "https://www.democracynow.org/es/2026/12/11/titulares",
       "who": [
         "ehilin"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "Mundo · Reuters",
-      "title": "Parlamento Europeo cita a TikTok",
-      "url": "https://www.reuters.com/technology/parlamento-europeo-tiktok-11-diciembre-2026",
+      "subtitle": "Mundo · Noticias ONU",
+      "title": "Myanmar: pobreza fuerza a familias a cu…",
+      "url": "https://news.un.org/es/story/2026/12/1542277",
       "who": [
         "ehilin"
       ],
