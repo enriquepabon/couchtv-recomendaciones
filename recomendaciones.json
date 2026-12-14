@@ -1,9 +1,9 @@
 {
-  "fecha": "2026-12-13",
-  "fuente": "respaldo",
+  "fecha": "2026-12-14",
+  "fuente": "claude",
   "cards": [
     {
-      "title": "Eres mi sueño hecho realidad",
+      "title": "Preciosa, te amo cada amanecer",
       "subtitle": "De tu esposo Enrique",
       "who": [
         "ehilin"
@@ -12,7 +12,7 @@
       "style": "note"
     },
     {
-      "title": "Pienso en grande y actúo hoy",
+      "title": "Hoy multiplico mi poder sin pausa",
       "subtitle": "Para ti, Kike, cada día",
       "who": [
         "kike"
@@ -36,42 +36,42 @@
     },
     {
       "subtitle": "Hoy en YouTube",
-      "title": "Joe Arroyo - Tal Para Cual",
-      "value": "Tendencia en Colombia",
-      "image": "https://i.ytimg.com/vi/vxRePkdz5bw/hqdefault.jpg",
+      "title": "Avengers Doomsday - Doom vs",
+      "value": "Clip de película oficial",
+      "image": "https://i.ytimg.com/vi/hBdk1_PuC5w/hqdefault.jpg",
       "app": "com.google.android.youtube.tv"
     },
     {
-      "subtitle": "IA · La Silla Vacía",
-      "title": "La inteligencia artificial pone a prueb…",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUF9EZkdRMnNubjlQS1N6VzNSUEFHMm1PcmVLcURKTm1JN3ZkWmpxbVkycjIwUjhtc0hSNnUtRmVUbldlQXBBZWV3OWRzbmJETE1xLWZmWVc5QjZteHgzNFEyQzZicG1VMldaU0NLLV9FT0tTRUtmb1B3c0l0UGgyVDlGSGhxdk0welJ5M19tOENJRjFTNUg0d2lYUmF0ZjVPcWlFMFFxQ2cxTl9id3BSRHM0Mlo4aFVqcC1HSGZjM1lxLWpLQmk3bWVRaUZVQUlSV1ZHamcwX3JSMEpycnFTbTZObXZuZw?oc=5",
+      "subtitle": "IA · Anthropic / PYMNTS",
+      "title": "Claude Opus 5.5 baja 40% de",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/anthropic-cuts-ai-processing-costs-40-with-opus-5-5-debut/",
       "who": [
         "kike"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "IA · El Colombiano",
-      "title": "OpenAI presenta GPT-6.3 Astra, su nuevo…",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPN2NlUFJ1enR2blN3Sy10YlZhUFhBX1NnZGlFVE9Ic2JPRkhKY01RamxQZ3BwME1lSklSQVpFNkEya2F6NkpmN1l3UE9XdXBqTVJaTV84ZmhZdWVnV1Z4NWF5QzlDZ3JjNjhVVXBuMnJzcW9QUGVLUldYVFFZc2lCcnBCdklRdHZpc2dGRjd5V2JCQnduNkItSkY3MHJrX0xyZzE1MkFScGV3bTB3dHY5MFpuUEJYd9IBuwFBVV95cUxQd0lyeHhWZXJLUnp2aFNuV3FKdlVHclhWNXN0N2ZKRVVubk51SzhPV19MYU12RFVXSjQ4bE85Um53ODRTQjV6RVUwdmxnRGwxX0tiN0lWVWQyd2dhSTFxU1VJWkY2LUJod01IRjMta3hjVnNNN0lfRTczMFBsZzZ1aFlxLTN6c2xlYlVDVGdiTy1KOXM0cHVPcnVydnlTMnhJU0JkeDdDeDVGbksyaFFNcUZXcnlqcGVLV1Vz?oc=5",
+      "subtitle": "IA · Noticias tecnológicas",
+      "title": "Google integra Claude en Gemini",
+      "url": "https://www.cio.com/article/4226718/openai-y-anthropic-reducen-los-costes-de-los-modelos-de-ia-a-medida-que-se-intensifica-la-competencia-en-relacion-calidad-precio.html",
       "who": [
         "kike"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "Mundo · Revista Semana",
-      "title": "Donald Trump se pronunció sobre una pos…",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdXdnR2pkV0E1a0FLeF96bkJ5cVF2cXZUbTcyWFFISjRscGdOeVUzVTR0R3JVUGZ6Uk5PZHc1eDUySzFhQkszb2ZJVjBhLXNQenl6MEFnajdwOEpuR0lpSGtwUHFKbER3dHpmOU80R3pZalZSbklTbmFqY2xHLTBrU2tmZmV1RUg3S2xMMWxUT3NaOUxIR1B0ellua0lwZS1INy10T0VnWE44cWRGdFFSYnByUF9kbHVCMHk5R2NXdU5UN2xfMEhDbEpwcDhHa00tQjduYmg2NHdpZGpr0gHiAUFVX3lxTE1iUUVVbE9Kb0xPbmdwSjF3a2NRMlRBYWV5MVNPcXZDY2NmVjZkRE9fMzhKel8xcEZKSjhRVTBMcjJmMWxveW9WckJPcGo1WTREeGxuZm0zY1VGNk5TVnRyQ2o2aUNlNWx3bkQxQ1ZPYkhGTjNxbko1bzFLYkhnR3BHUWlRUzBhZjNoQTljRXh2bnJkMjBQU1k2LUJzREpLT20yVEdUNENxTl9wUTAycUNMNlNrMkZCc3hWbDlfWDVfcjNpTXJTZkZHZmhqWEtvRGIzTWZ6eXRyOHBoaTJhZHVIZFE?oc=5",
+      "subtitle": "Mundo · CNN Español",
+      "title": "Trump recibe cumbre del G20",
+      "url": "https://cnnespanol.cnn.com/2026/12/14/mundo/5-cosas-14-diciembre-2026-orix",
       "who": [
         "ehilin"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "Mundo · CNN en Español",
-      "title": "Israelíes celebran un \"milagro\" en la P…",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTFU0OVhvTm9QbFpaalp6cGN3TTg0cTdYclFxV25EalVDd0g5WEdfemFSa0Z2NXN3Uk1nVURoN3NfMm9LX21jeUJWSmVVOUVpby1EWVBFX3BTamF4NHNtNV85dm9HekVXWmQ0WjMzUm5qU0ZmNERkbXhielZCMUVXRmxGaHNGQQ?oc=5",
+      "subtitle": "Mundo · AP News",
+      "title": "Terremoto en China deja 61 m",
+      "url": "https://apnews.com/article/china-sismo-noroeste-gansu-muertos-467539e557bddafcfc9a15ba86f7c5a0",
       "who": [
         "ehilin"
       ],
