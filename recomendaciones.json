@@ -1,9 +1,9 @@
 {
-  "fecha": "2026-12-12",
-  "fuente": "claude",
+  "fecha": "2026-12-13",
+  "fuente": "respaldo",
   "cards": [
     {
-      "title": "Preciosa, mi destino es volver a ti",
+      "title": "Eres mi sueño hecho realidad",
       "subtitle": "De tu esposo Enrique",
       "who": [
         "ehilin"
@@ -12,7 +12,7 @@
       "style": "note"
     },
     {
-      "title": "Hoy multiplico mi talento con claridad",
+      "title": "Pienso en grande y actúo hoy",
       "subtitle": "Para ti, Kike, cada día",
       "who": [
         "kike"
@@ -22,56 +22,56 @@
     },
     {
       "subtitle": "Hoy en Netflix",
-      "title": "Nobody Wants This",
-      "value": "Serie · Comedia románti…",
-      "image": "https://images.justwatch.com/poster/307521457/s332/nobody-wants-this.jpg",
+      "title": "El cuerpo",
+      "value": "Serie · Drama",
+      "image": "https://images.justwatch.com/poster/358375841/s332/the-body.jpg",
       "app": "com.netflix.ninja"
     },
     {
       "subtitle": "Hoy en Prime Video",
-      "title": "Maxton Hall · T3 Final",
-      "value": "Serie · Romance",
-      "image": "https://m.media-amazon.com/images/S/pv-target-images/f38347c4cdae39ee0d5b2ec24fcc491aa9df7b8bfda5b88d6c05577ec40cab4c.jpg",
+      "title": "El Señor de los Anillos: Los Anillos de…",
+      "value": "Serie · Drama",
+      "image": "https://images.justwatch.com/poster/301085330/s332/el-senor-de-los-anillos.jpg",
       "app": "com.amazon.amazonvideo.livingroom"
     },
     {
       "subtitle": "Hoy en YouTube",
-      "title": "Se te hizo tarde",
-      "value": "Música en tendencia",
-      "image": "https://i.ytimg.com/vi/oiM2m8H3iOk/hqdefault.jpg",
+      "title": "Joe Arroyo - Tal Para Cual",
+      "value": "Tendencia en Colombia",
+      "image": "https://i.ytimg.com/vi/vxRePkdz5bw/hqdefault.jpg",
       "app": "com.google.android.youtube.tv"
     },
     {
-      "subtitle": "IA · Euronews",
-      "title": "TIME elige a Dario Amodei como Persona…",
-      "url": "https://es.euronews.com/2026/12/10/time-nombra-a-dario-amodei-ceo-de-anthropic-persona-del-ano-2026",
+      "subtitle": "IA · La Silla Vacía",
+      "title": "La inteligencia artificial pone a prueb…",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUF9EZkdRMnNubjlQS1N6VzNSUEFHMm1PcmVLcURKTm1JN3ZkWmpxbVkycjIwUjhtc0hSNnUtRmVUbldlQXBBZWV3OWRzbmJETE1xLWZmWVc5QjZteHgzNFEyQzZicG1VMldaU0NLLV9FT0tTRUtmb1B3c0l0UGgyVDlGSGhxdk0welJ5M19tOENJRjFTNUg0d2lYUmF0ZjVPcWlFMFFxQ2cxTl9id3BSRHM0Mlo4aFVqcC1HSGZjM1lxLWpLQmk3bWVRaUZVQUlSV1ZHamcwX3JSMEpycnFTbTZObXZuZw?oc=5",
       "who": [
         "kike"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "IA · Anthropic",
-      "title": "Anthropic restringe Claude para evitar…",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "subtitle": "IA · El Colombiano",
+      "title": "OpenAI presenta GPT-6.3 Astra, su nuevo…",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPN2NlUFJ1enR2blN3Sy10YlZhUFhBX1NnZGlFVE9Ic2JPRkhKY01RamxQZ3BwME1lSklSQVpFNkEya2F6NkpmN1l3UE9XdXBqTVJaTV84ZmhZdWVnV1Z4NWF5QzlDZ3JjNjhVVXBuMnJzcW9QUGVLUldYVFFZc2lCcnBCdklRdHZpc2dGRjd5V2JCQnduNkItSkY3MHJrX0xyZzE1MkFScGV3bTB3dHY5MFpuUEJYd9IBuwFBVV95cUxQd0lyeHhWZXJLUnp2aFNuV3FKdlVHclhWNXN0N2ZKRVVubk51SzhPV19MYU12RFVXSjQ4bE85Um53ODRTQjV6RVUwdmxnRGwxX0tiN0lWVWQyd2dhSTFxU1VJWkY2LUJod01IRjMta3hjVnNNN0lfRTczMFBsZzZ1aFlxLTN6c2xlYlVDVGdiTy1KOXM0cHVPcnVydnlTMnhJU0JkeDdDeDVGbksyaFFNcUZXcnlqcGVLV1Vz?oc=5",
       "who": [
         "kike"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "Mundo · Democracy Now",
-      "title": "Gadi Eisenkot jura como Primer Ministro…",
-      "url": "https://www.democracynow.org/es/2026/12/11/titulares",
+      "subtitle": "Mundo · Revista Semana",
+      "title": "Donald Trump se pronunció sobre una pos…",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdXdnR2pkV0E1a0FLeF96bkJ5cVF2cXZUbTcyWFFISjRscGdOeVUzVTR0R3JVUGZ6Uk5PZHc1eDUySzFhQkszb2ZJVjBhLXNQenl6MEFnajdwOEpuR0lpSGtwUHFKbER3dHpmOU80R3pZalZSbklTbmFqY2xHLTBrU2tmZmV1RUg3S2xMMWxUT3NaOUxIR1B0ellua0lwZS1INy10T0VnWE44cWRGdFFSYnByUF9kbHVCMHk5R2NXdU5UN2xfMEhDbEpwcDhHa00tQjduYmg2NHdpZGpr0gHiAUFVX3lxTE1iUUVVbE9Kb0xPbmdwSjF3a2NRMlRBYWV5MVNPcXZDY2NmVjZkRE9fMzhKel8xcEZKSjhRVTBMcjJmMWxveW9WckJPcGo1WTREeGxuZm0zY1VGNk5TVnRyQ2o2aUNlNWx3bkQxQ1ZPYkhGTjNxbko1bzFLYkhnR3BHUWlRUzBhZjNoQTljRXh2bnJkMjBQU1k2LUJzREpLT20yVEdUNENxTl9wUTAycUNMNlNrMkZCc3hWbDlfWDVfcjNpTXJTZkZHZmhqWEtvRGIzTWZ6eXRyOHBoaTJhZHVIZFE?oc=5",
       "who": [
         "ehilin"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "Mundo · Noticias ONU",
-      "title": "Myanmar: pobreza fuerza a familias a cu…",
-      "url": "https://news.un.org/es/story/2026/12/1542277",
+      "subtitle": "Mundo · CNN en Español",
+      "title": "Israelíes celebran un \"milagro\" en la P…",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTFU0OVhvTm9QbFpaalp6cGN3TTg0cTdYclFxV25EalVDd0g5WEdfemFSa0Z2NXN3Uk1nVURoN3NfMm9LX21jeUJWSmVVOUVpby1EWVBFX3BTamF4NHNtNV85dm9HekVXWmQ0WjMzUm5qU0ZmNERkbXhielZCMUVXRmxGaHNGQQ?oc=5",
       "who": [
         "ehilin"
       ],
