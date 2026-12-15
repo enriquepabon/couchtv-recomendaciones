@@ -1,9 +1,9 @@
 {
-  "fecha": "2026-12-14",
-  "fuente": "claude",
+  "fecha": "2026-12-15",
+  "fuente": "respaldo",
   "cards": [
     {
-      "title": "Preciosa, te amo cada amanecer",
+      "title": "Me enamoras todos los días",
       "subtitle": "De tu esposo Enrique",
       "who": [
         "ehilin"
@@ -12,7 +12,7 @@
       "style": "note"
     },
     {
-      "title": "Hoy multiplico mi poder sin pausa",
+      "title": "El éxito es mi estado natural",
       "subtitle": "Para ti, Kike, cada día",
       "who": [
         "kike"
@@ -22,9 +22,9 @@
     },
     {
       "subtitle": "Hoy en Netflix",
-      "title": "El cuerpo",
-      "value": "Serie · Drama",
-      "image": "https://images.justwatch.com/poster/358375841/s332/the-body.jpg",
+      "title": "Palacio",
+      "value": "Serie · Crimen",
+      "image": "https://images.justwatch.com/poster/357106986/s332/palacio.jpg",
       "app": "com.netflix.ninja"
     },
     {
@@ -36,42 +36,42 @@
     },
     {
       "subtitle": "Hoy en YouTube",
-      "title": "Avengers Doomsday - Doom vs",
-      "value": "Clip de película oficial",
-      "image": "https://i.ytimg.com/vi/hBdk1_PuC5w/hqdefault.jpg",
+      "title": "Maná - Mariposa Traicionera | Letra",
+      "value": "Tendencia en Colombia",
+      "image": "https://i.ytimg.com/vi/YKk948HgTEI/hqdefault.jpg",
       "app": "com.google.android.youtube.tv"
     },
     {
-      "subtitle": "IA · Anthropic / PYMNTS",
-      "title": "Claude Opus 5.5 baja 40% de",
-      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/anthropic-cuts-ai-processing-costs-40-with-opus-5-5-debut/",
+      "subtitle": "IA · France 24",
+      "title": "En directo: la inteligencia artificial…",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNalNhOTY1eFFGdERfTDY5aDJvM3RUTXRxX2ZjYnhyellHZERJRFhiTC0xV2JZY0xrV0NidmtCdXljb3dRMk5FUUhuaHVCRkZ2bmtfUmJTN1NTNWxaSng3X3lscFBPbUppaEFkV3FhYXFld2ExWXZmRElNMFNwVHlERkJOQ2FwdUdOSzlqZkticzAwYzctNkZSN21sUEhyOG5tLXRmZ1RoWU4xYjVKM0JTWG9MdkRwOUozb2wxUUFCdlM5Y2Y4VTM1NDN1V1BjdzA2anFYbXBCTjA4RjJreVBFS3V4XzVZNHJLeUE?oc=5",
       "who": [
         "kike"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "IA · Noticias tecnológicas",
-      "title": "Google integra Claude en Gemini",
-      "url": "https://www.cio.com/article/4226718/openai-y-anthropic-reducen-los-costes-de-los-modelos-de-ia-a-medida-que-se-intensifica-la-competencia-en-relacion-calidad-precio.html",
+      "subtitle": "IA · Facebook",
+      "title": "¿En qué se parece entrenar una intelige…",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRlQxTkJ2Z3Z1azZaV1hpdUFjNktoMms0b25EcXFoOFRXdm5CalVZUG1sRzQ1LW5mR1dIa3lDdFN0bXg3cTBTUWtIX0ZYM0NocDZESkdYd21wZm9fZ0RhQmpSYld3NUpkaGcwSWtRRFZUMUtJYmVYVjJ0bDN4U3gzNlFWZWpkN09WZ3lQVm5mSzZidnMycXdybk9pS0dLblgxemNZWUs0NkE1cmRfeWlCcGtaMVF6TzA2UWxnVi1ieVdXY2x4bWJycmZLZnY1U1BIa2ZPbW44LXhEdw?oc=5",
       "who": [
         "kike"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "Mundo · CNN Español",
-      "title": "Trump recibe cumbre del G20",
-      "url": "https://cnnespanol.cnn.com/2026/12/14/mundo/5-cosas-14-diciembre-2026-orix",
+      "subtitle": "Mundo · CNN en Español",
+      "title": "Delcy Rodríguez anuncia un indulto pres…",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSGVfbTVrVmQxZ2RxQjlESVhYNTBHYmYtMHltUm5tRzY5aWpMajNGUjB6MlZ0OGVBTVVMYlQ0ODFBdmlZaHMyOXZLU1pFNFZuQmZRdGpaenZ6UEFVSW9GOFZSczVVdnhRSnYyT2ZkYkE3Zm1SeVNnWWczc3d1Y1VNeXJqTHdGeU9FSkJueGt0d3R5NDVPa1hIYmxucUFtbmpzU0dzUk9GT3dvdkRC?oc=5",
       "who": [
         "ehilin"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "Mundo · AP News",
-      "title": "Terremoto en China deja 61 m",
-      "url": "https://apnews.com/article/china-sismo-noroeste-gansu-muertos-467539e557bddafcfc9a15ba86f7c5a0",
+      "subtitle": "Mundo · BBC",
+      "title": "Cumbre del G20: Cómo Trump convirtió a…",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBaRzVzRlpaM2tSTUkzZ0dKa3E4X3pndWN1Wm91bDdQQXJhZTZqQWR3SDlyTWM3WjJsRndsdEZjdTBiaHo4ekdnRU9fRFFLb1dYUUNPbHVxY05kVnRB0gFiQVVfeXFMT0VtY09sUjZtRFZPNlV5bnVva0tmM3VvVURGWGhXMVludWpIYTNyVHFRWXVET0tnbjQ5bjVFZTl1enhqUjQ2R25xQ3d5Wng2MlhUbDZZUEt3d3VZNlZLNFJIZmc?oc=5",
       "who": [
         "ehilin"
       ],
