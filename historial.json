@@ -425,11 +425,18 @@
   },
   {
     "fecha": "2026-12-15",
-    "fuente": "respaldo",
-    "mensaje_ehilin": "Me enamoras todos los días",
-    "mensaje_kike": "El éxito es mi estado natural",
-    "netflix": "Palacio",
-    "prime": "El Señor de los Anillos: Los Anillos de…",
-    "youtube": "Maná - Mariposa Traicionera | Letra"
+    "fuente": "claude",
+    "mensaje_ehilin": "Mi amor, tu sonrisa ilumina mi día",
+    "mensaje_kike": "Hoy creo oportunidades sin pausa",
+    "youtube": "El Señor de los Anillos: La Cacería",
+    "youtube_por_que": "Uno de los tráilers más esperados de 2027; tendencia #2 en Colombia hoy",
+    "noticias_ia": [
+      "Anthropic actualiza riesgos de IA",
+      "Claude Fable 5.2: nuevo modelo para téc…"
+    ],
+    "noticias_mundo": [
+      "G20 en Florida: Putin y Zelensky en age…",
+      "Venezuela: indulto para 1.000 por viole…"
+    ]
   }
 ]
