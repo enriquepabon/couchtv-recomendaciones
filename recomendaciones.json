@@ -1,9 +1,9 @@
 {
-  "fecha": "2026-12-15",
+  "fecha": "2026-12-16",
   "fuente": "claude",
   "cards": [
     {
-      "title": "Mi amor, tu sonrisa ilumina mi día",
+      "title": "Preciosa, tu amor es mi brújula",
       "subtitle": "De tu esposo Enrique",
       "who": [
         "ehilin"
@@ -12,7 +12,7 @@
       "style": "note"
     },
     {
-      "title": "Hoy creo oportunidades sin pausa",
+      "title": "Hoy atrae lo que merezco",
       "subtitle": "Para ti, Kike, cada día",
       "who": [
         "kike"
@@ -29,40 +29,40 @@
     },
     {
       "subtitle": "Hoy en Prime Video",
-      "title": "El Señor de los Anillos: Los Anillos de…",
-      "value": "Serie · Drama",
-      "image": "https://images.justwatch.com/poster/301085330/s332/el-senor-de-los-anillos.jpg",
+      "title": "La Invitación",
+      "value": "Película · Comedia",
+      "image": "https://images.justwatch.com/poster/346930643/s332/la-invitacion-2026.jpg",
       "app": "com.amazon.amazonvideo.livingroom"
     },
     {
       "subtitle": "Hoy en YouTube",
-      "title": "El Señor de los Anillos: La Cacería",
-      "value": "Tráiler oficial",
-      "image": "https://i.ytimg.com/vi/pmvYi5LeV0I/hqdefault.jpg",
+      "title": "Sonic 4 · Tráiler",
+      "value": "Tráiler de película",
+      "image": "https://i.ytimg.com/vi/cgRn9XNmP3Y/hqdefault.jpg",
       "app": "com.google.android.youtube.tv"
     },
     {
-      "subtitle": "IA · Anthropic",
-      "title": "Anthropic actualiza riesgos de IA",
-      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "subtitle": "IA · Slash Digital",
+      "title": "GPT-6.3 Astra: OpenAI lanza su modelo e…",
+      "url": "https://slash-digital.io/insights/ai-models-2026/",
       "who": [
         "kike"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "IA · Anthropic",
-      "title": "Claude Fable 5.2: nuevo modelo para téc…",
-      "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+      "subtitle": "IA · Anthropic (YouTube)",
+      "title": "Anthropic anuncia un salto inminente de…",
+      "url": "https://www.youtube.com/watch?v=8SEXQ-bBi5k",
       "who": [
         "kike"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "Mundo · CNN Español",
-      "title": "G20 en Florida: Putin y Zelensky en age…",
-      "url": "https://cnnespanol.cnn.com/2026/12/15/mundo/5-cosas-15-de-diciembre-orix",
+      "subtitle": "Mundo · DW",
+      "title": "G20 omite Ucrania y cambio climático",
+      "url": "https://www.dw.com/es/declaraci%C3%B3n-final-del-g20-evita-menciones-a-la-guerra-en-ucrania/a-80234789",
       "who": [
         "ehilin"
       ],
@@ -70,8 +70,8 @@
     },
     {
       "subtitle": "Mundo · CNN Español",
-      "title": "Venezuela: indulto para 1.000 por viole…",
-      "url": "https://cnnespanol.cnn.com/2026/12/14/venezuela/delcy-rodriguez-indulto-presidencial-violencia-politica-orix",
+      "title": "Dos aviones chocan en JFK; 300 evacuados",
+      "url": "https://cnnespanol.cnn.com/2026/12/15/eeuu/video/aeropuerto-jfk-nueva-york-trax",
       "who": [
         "ehilin"
       ],
