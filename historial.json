@@ -1,23 +1,5 @@
 [
   {
-    "fecha": "2026-11-16",
-    "fuente": "claude",
-    "netflix": "Al este del Edén",
-    "netflix_por_que": "Drama de época de 2026, estreno popular en Netflix Colombia y buena opción para ver en pareja sin repetir lo de estos días.",
-    "prime": "Proyecto Salvación",
-    "prime_por_que": "Estreno de 2026 muy comentado en Prime Video: aventura espacial con humor y emoción, ideal para la pantalla grande de la sala.",
-    "youtube": "Daddy Yankee y amigos: Latin GRAMMY",
-    "youtube_por_que": "Actuación en vivo de los Latin GRAMMY 2026, en tendencia musical en Colombia y con buen sonido para el TV.",
-    "noticias_ia": [
-      "Anthropic debuta en Nasdaq el jueves",
-      "Google lanza Gemini 4 Carbon"
-    ],
-    "noticias_mundo": [
-      "Cumbre Xi, Trump y Putin el jueves",
-      "Rusia rechaza a Ucrania en la OTAN"
-    ]
-  },
-  {
     "fecha": "2026-11-17",
     "fuente": "respaldo",
     "netflix": "Dragon Ball Super: Beerus",
@@ -439,6 +421,24 @@
     "noticias_mundo": [
       "G20 omite Ucrania y cambio climático",
       "Dos aviones chocan en JFK; 300 evacuados"
+    ]
+  },
+  {
+    "fecha": "2026-12-17",
+    "fuente": "claude",
+    "mensaje_ehilin": "Preciosa, tu luz guía mi camino",
+    "mensaje_kike": "Hoy multiplico mi poder sin límite",
+    "prime": "Black Box: Vuelo 298",
+    "prime_por_que": "Thriller sobrenatural con misterio en un vuelo comercial; entretenimiento de calidad para adultos el 3 de diciembre",
+    "youtube": "Reik - Ya Me Enteré",
+    "youtube_por_que": "Música oficial de Reik, entrada #1 en tendencias de YouTube Colombia hoy, perfecta para TV en familia",
+    "noticias_ia": [
+      "Anthropic y OpenAI unidos por criptogra…",
+      "OpenAI valúa $1.25T pero cierra $11B"
+    ],
+    "noticias_mundo": [
+      "Pedro Sánchez: último día en España",
+      "Sismo fuerte en sur de África"
     ]
   }
 ]
