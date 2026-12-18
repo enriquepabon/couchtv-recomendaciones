@@ -1,12 +1,5 @@
 [
   {
-    "fecha": "2026-11-17",
-    "fuente": "respaldo",
-    "netflix": "Dragon Ball Super: Beerus",
-    "prime": "Carrie",
-    "youtube": "HAGALO (Remix)"
-  },
-  {
     "fecha": "2026-11-18",
     "fuente": "respaldo",
     "netflix": "Un trabajo maldito",
@@ -439,6 +432,20 @@
     "noticias_mundo": [
       "Pedro Sánchez: último día en España",
       "Sismo fuerte en sur de África"
+    ]
+  },
+  {
+    "fecha": "2026-12-18",
+    "fuente": "claude",
+    "mensaje_ehilin": "Preciosa, mi eternidad eres tú",
+    "mensaje_kike": "Hoy multiplico mi potencia sin límite",
+    "noticias_ia": [
+      "Claude amplía acceso a artifacts",
+      "OpenAI presenta GPT-5 con mejoras en ra…"
+    ],
+    "noticias_mundo": [
+      "Paz en Oriente Medio: acuerdo histórico",
+      "Colombia: reforma tributaria aprobada"
     ]
   }
 ]
