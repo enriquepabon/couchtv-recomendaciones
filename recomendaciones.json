@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-18",
+  "fecha": "2026-12-19",
   "fuente": "claude",
   "cards": [
     {
@@ -36,42 +36,42 @@
     },
     {
       "subtitle": "Hoy en YouTube",
-      "title": "Reik - Ya Me Enteré",
-      "value": "Tendencia en Colombia",
-      "image": "https://i.ytimg.com/vi/Fo3VywhzcFI/hqdefault.jpg",
+      "title": "La Escapadita",
+      "value": "Folclor · Binomio de Oro",
+      "image": "https://i.ytimg.com/vi/h6sXtmQtU5Q/hqdefault.jpg",
       "app": "com.google.android.youtube.tv"
     },
     {
-      "subtitle": "IA · Anthropic Blog",
-      "title": "Claude amplía acceso a artifacts",
-      "url": "https://www.anthropic.com/news/claude-artifacts",
+      "subtitle": "IA · OpenAI Blog",
+      "title": "OpenAI y Anthropic hallan debilidades e…",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
       "who": [
         "kike"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "IA · OpenAI Newsroom",
-      "title": "OpenAI presenta GPT-5 con mejoras en ra…",
-      "url": "https://openai.com/news/gpt-5-announcement",
+      "subtitle": "IA · Yahoo Finance",
+      "title": "Anthropic lanza Claude Opus 5.5",
+      "url": "https://finance.yahoo.com/technology/article/anthropic-launches-opus-55-its-first-model-since-ceo-amodei-called-for-ai-slowdown-163000869.html",
       "who": [
         "kike"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "Mundo · BBC Mundo",
-      "title": "Paz en Oriente Medio: acuerdo histórico",
-      "url": "https://www.bbc.com/mundo/articulos-mundo",
+      "subtitle": "Mundo · Telemundo 51",
+      "title": "Colombia rompe relaciones con Cuba y Ni…",
+      "url": "https://www.telemundo51.com/noticias/mundo/colombia-rompe-relaciones-cuba-nicaragua/2860692/",
       "who": [
         "ehilin"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "Mundo · El Tiempo",
-      "title": "Colombia: reforma tributaria aprobada",
-      "url": "https://www.eltiempo.com/",
+      "subtitle": "Mundo · Logística 360",
+      "title": "Acuerdo comercial Colombia-EEUU reduce…",
+      "url": "https://logistica360.co/colombia-y-ee-uu-pactan-cambios-aduaneros-y-alivio-arancelario/",
       "who": [
         "ehilin"
       ],

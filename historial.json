@@ -1,12 +1,5 @@
 [
   {
-    "fecha": "2026-11-18",
-    "fuente": "respaldo",
-    "netflix": "Un trabajo maldito",
-    "prime": "La Lista Final",
-    "youtube": "Hágalo (Remix) - Køddy G ❌ Ryan Castro"
-  },
-  {
     "fecha": "2026-11-19",
     "fuente": "respaldo",
     "netflix": "Lupin",
@@ -446,6 +439,20 @@
     "noticias_mundo": [
       "Paz en Oriente Medio: acuerdo histórico",
       "Colombia: reforma tributaria aprobada"
+    ]
+  },
+  {
+    "fecha": "2026-12-19",
+    "fuente": "claude",
+    "youtube": "La Escapadita",
+    "youtube_por_que": "Los Dotores de la Carranga en tendencias Colombia. Música folclórica viva, perfecta para ver en familia en TV.",
+    "noticias_ia": [
+      "OpenAI y Anthropic hallan debilidades e…",
+      "Anthropic lanza Claude Opus 5.5"
+    ],
+    "noticias_mundo": [
+      "Colombia rompe relaciones con Cuba y Ni…",
+      "Acuerdo comercial Colombia-EEUU reduce…"
     ]
   }
 ]
