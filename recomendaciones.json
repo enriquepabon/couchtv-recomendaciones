@@ -1,9 +1,9 @@
 {
-  "fecha": "2026-12-19",
+  "fecha": "2026-12-20",
   "fuente": "claude",
   "cards": [
     {
-      "title": "Preciosa, mi eternidad eres tú",
+      "title": "Preciosa, mi mayor aventura eres tú",
       "subtitle": "De tu esposo Enrique",
       "who": [
         "ehilin"
@@ -12,7 +12,7 @@
       "style": "note"
     },
     {
-      "title": "Hoy multiplico mi potencia sin límite",
+      "title": "Hoy multiplico mi talento sin medida",
       "subtitle": "Para ti, Kike, cada día",
       "who": [
         "kike"
@@ -22,16 +22,16 @@
     },
     {
       "subtitle": "Hoy en Netflix",
-      "title": "Palacio",
-      "value": "Serie · Crimen",
-      "image": "https://images.justwatch.com/poster/357106986/s332/palacio.jpg",
+      "title": "Fool Night",
+      "value": "Animación · Drama",
+      "image": "https://images.justwatch.com/poster/358356623/s332/fool-night.jpg",
       "app": "com.netflix.ninja"
     },
     {
       "subtitle": "Hoy en Prime Video",
-      "title": "Black Box: Vuelo 298",
-      "value": "Película · Thriller",
-      "image": "https://m.media-amazon.com/images/S/pv-target-images/a3d0987c26d5783dfff36eeca37863781b42ef45515d7f2996100f7c641d466a.jpg",
+      "title": "Blade Runner 2099",
+      "value": "Serie · Ciencia ficción",
+      "image": "https://images.justwatch.com/poster/347616853/s332/blade-runner-2099.jpg",
       "app": "com.amazon.amazonvideo.livingroom"
     },
     {

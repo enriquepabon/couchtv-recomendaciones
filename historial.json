@@ -1,12 +1,5 @@
 [
   {
-    "fecha": "2026-11-19",
-    "fuente": "respaldo",
-    "netflix": "Lupin",
-    "prime": "Materia oscura",
-    "youtube": "Avengers: Doomsday | The Return | In Th…"
-  },
-  {
     "fecha": "2026-11-20",
     "fuente": "respaldo",
     "netflix": "El cuerpo",
@@ -454,5 +447,15 @@
       "Colombia rompe relaciones con Cuba y Ni…",
       "Acuerdo comercial Colombia-EEUU reduce…"
     ]
+  },
+  {
+    "fecha": "2026-12-20",
+    "fuente": "claude",
+    "mensaje_ehilin": "Preciosa, mi mayor aventura eres tú",
+    "mensaje_kike": "Hoy multiplico mi talento sin medida",
+    "netflix": "Fool Night",
+    "netflix_por_que": "Serie nueva de 2026, mezcla de animación, drama y misterio poco vista estas semanas",
+    "prime": "Blade Runner 2099",
+    "prime_por_que": "Estreno reciente de Prime, secuela de clásico, aventura futurista para adultos"
   }
 ]
