@@ -1,9 +1,9 @@
 {
-  "fecha": "2026-12-20",
+  "fecha": "2026-12-21",
   "fuente": "claude",
   "cards": [
     {
-      "title": "Preciosa, mi mayor aventura eres tú",
+      "title": "Preciosa, hoy elijo tu risa",
       "subtitle": "De tu esposo Enrique",
       "who": [
         "ehilin"
@@ -12,7 +12,7 @@
       "style": "note"
     },
     {
-      "title": "Hoy multiplico mi talento sin medida",
+      "title": "Construyo éxito con decisión",
       "subtitle": "Para ti, Kike, cada día",
       "who": [
         "kike"
@@ -36,42 +36,42 @@
     },
     {
       "subtitle": "Hoy en YouTube",
-      "title": "La Escapadita",
-      "value": "Folclor · Binomio de Oro",
-      "image": "https://i.ytimg.com/vi/h6sXtmQtU5Q/hqdefault.jpg",
+      "title": "Ella Baila Sola",
+      "value": "Tendencia en Colombia",
+      "image": "https://i.ytimg.com/vi/lZiaYpD9ZrI/hqdefault.jpg",
       "app": "com.google.android.youtube.tv"
     },
     {
-      "subtitle": "IA · OpenAI Blog",
-      "title": "OpenAI y Anthropic hallan debilidades e…",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "subtitle": "IA · Ecosistema Startup",
+      "title": "Google lanza Gemini Agent",
+      "url": "https://ecosistemastartup.com/google-lanza-gemini-agent-y-entra-a-la-guerra-de-agentes/",
       "who": [
         "kike"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "IA · Yahoo Finance",
-      "title": "Anthropic lanza Claude Opus 5.5",
-      "url": "https://finance.yahoo.com/technology/article/anthropic-launches-opus-55-its-first-model-since-ceo-amodei-called-for-ai-slowdown-163000869.html",
+      "subtitle": "IA · Ecosistema Startup",
+      "title": "OpenAI expande Dot a ChatGPT",
+      "url": "https://ecosistemastartup.com/google-cloud-suma-claude-y-openai-a-su-agente-gemini/",
       "who": [
         "kike"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "Mundo · Telemundo 51",
-      "title": "Colombia rompe relaciones con Cuba y Ni…",
-      "url": "https://www.telemundo51.com/noticias/mundo/colombia-rompe-relaciones-cuba-nicaragua/2860692/",
+      "subtitle": "Mundo · La República",
+      "title": "Maduro ante corte federal NY",
+      "url": "https://www.larepublica.co/globoeconomia/nicolas-maduro-es-trasladado-a-un-tribunal-en-nueva-york-tras-pasar-la-noche-en-prision-4300293",
       "who": [
         "ehilin"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "Mundo · Logística 360",
-      "title": "Acuerdo comercial Colombia-EEUU reduce…",
-      "url": "https://logistica360.co/colombia-y-ee-uu-pactan-cambios-aduaneros-y-alivio-arancelario/",
+      "subtitle": "Mundo · Euronews",
+      "title": "Terremoto 5.8 en China",
+      "url": "https://es.euronews.com/2026/12/14",
       "who": [
         "ehilin"
       ],
