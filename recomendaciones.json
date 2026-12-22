@@ -1,9 +1,9 @@
 {
-  "fecha": "2026-12-21",
+  "fecha": "2026-12-22",
   "fuente": "claude",
   "cards": [
     {
-      "title": "Preciosa, hoy elijo tu risa",
+      "title": "Mi amor, tu risa hoy ilumina",
       "subtitle": "De tu esposo Enrique",
       "who": [
         "ehilin"
@@ -12,7 +12,7 @@
       "style": "note"
     },
     {
-      "title": "Construyo éxito con decisión",
+      "title": "Hoy multiplico mi talento sin límite",
       "subtitle": "Para ti, Kike, cada día",
       "who": [
         "kike"
@@ -36,33 +36,33 @@
     },
     {
       "subtitle": "Hoy en YouTube",
-      "title": "Ella Baila Sola",
+      "title": "The Pitt Season 3 Trailer",
       "value": "Tendencia en Colombia",
-      "image": "https://i.ytimg.com/vi/lZiaYpD9ZrI/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/uGHNo4WRhe8/hqdefault.jpg",
       "app": "com.google.android.youtube.tv"
     },
     {
-      "subtitle": "IA · Ecosistema Startup",
-      "title": "Google lanza Gemini Agent",
-      "url": "https://ecosistemastartup.com/google-lanza-gemini-agent-y-entra-a-la-guerra-de-agentes/",
+      "subtitle": "IA · Infobae",
+      "title": "Anthropic lanza Opus 5.6",
+      "url": "https://www.infobae.com/america/agencias/2026/12/22/anthropic-lanza-opus-56-y-sonnet-56-con-un-salto-en-rendimiento-aunque-limita-investigar-el-preentrenamiento-de-ia/",
       "who": [
         "kike"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "IA · Ecosistema Startup",
-      "title": "OpenAI expande Dot a ChatGPT",
-      "url": "https://ecosistemastartup.com/google-cloud-suma-claude-y-openai-a-su-agente-gemini/",
+      "subtitle": "IA · Listín Diario",
+      "title": "2026: año de agentes IA en orgs",
+      "url": "https://listindiario.com/las-mundiales/20251216/2026-sera-ano-agentes-ia-intengren-manera-profunda-organizaciones-google-cloud_886375.html",
       "who": [
         "kike"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "Mundo · La República",
-      "title": "Maduro ante corte federal NY",
-      "url": "https://www.larepublica.co/globoeconomia/nicolas-maduro-es-trasladado-a-un-tribunal-en-nueva-york-tras-pasar-la-noche-en-prision-4300293",
+      "subtitle": "Mundo · Infobae",
+      "title": "13 muertos en bombardeo en Saná",
+      "url": "https://www.infobae.com/america/agencias/2026/12/22/al-menos-13-muertos-en-un-bombardeo-atribuido-a-asaudi-en-un-campamento-al-norte-de-sana/",
       "who": [
         "ehilin"
       ],
@@ -70,8 +70,8 @@
     },
     {
       "subtitle": "Mundo · Euronews",
-      "title": "Terremoto 5.8 en China",
-      "url": "https://es.euronews.com/2026/12/14",
+      "title": "Macron propone misión post-FINUL",
+      "url": "https://www.euronews.com/2026/12/21/macron-calls-for-new-multinational-mission-in-southern-lebanon-as-he-visits-french-troops",
       "who": [
         "ehilin"
       ],
