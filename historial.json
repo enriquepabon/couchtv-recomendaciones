@@ -1,12 +1,5 @@
 [
   {
-    "fecha": "2026-11-22",
-    "fuente": "respaldo",
-    "netflix": "Palomas negras",
-    "prime": "El Señor de los Anillos: Los Anillos de…",
-    "youtube": "Snyder, ¿deja Escape de Nueva York por…"
-  },
-  {
     "fecha": "2026-11-23",
     "fuente": "respaldo",
     "netflix": "Godzilla Minus One",
@@ -474,6 +467,26 @@
     "noticias_mundo": [
       "13 muertos en bombardeo en Saná",
       "Macron propone misión post-FINUL"
+    ]
+  },
+  {
+    "fecha": "2026-12-23",
+    "fuente": "claude",
+    "mensaje_ehilin": "Preciosa, tu sonrisa es mi paz.",
+    "mensaje_kike": "Atrae dinero, fama y plenitud.",
+    "netflix": "Give Me Some Sugah",
+    "netflix_por_que": "Comedia romántica ligera para pareja, trending en Netflix",
+    "prime": "Runner",
+    "prime_por_que": "Thriller ágil y entretenido, top 1 Prime Video Colombia",
+    "youtube": "Plegaria Rodolfo Aicardi",
+    "youtube_por_que": "Música tropical oficial, tendencia en YouTube Colombia",
+    "noticias_ia": [
+      "Anthropic lanza Opus 5.6",
+      "Rusia usa IA para influencia"
+    ],
+    "noticias_mundo": [
+      "Serbia: 20 muertos en explosión",
+      "Condenan médicos de Maradona"
     ]
   }
 ]

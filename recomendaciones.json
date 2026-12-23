@@ -1,9 +1,9 @@
 {
-  "fecha": "2026-12-22",
+  "fecha": "2026-12-23",
   "fuente": "claude",
   "cards": [
     {
-      "title": "Mi amor, tu risa hoy ilumina",
+      "title": "Preciosa, tu sonrisa es mi paz.",
       "subtitle": "De tu esposo Enrique",
       "who": [
         "ehilin"
@@ -12,7 +12,7 @@
       "style": "note"
     },
     {
-      "title": "Hoy multiplico mi talento sin límite",
+      "title": "Atrae dinero, fama y plenitud.",
       "subtitle": "Para ti, Kike, cada día",
       "who": [
         "kike"
@@ -22,47 +22,47 @@
     },
     {
       "subtitle": "Hoy en Netflix",
-      "title": "Fool Night",
-      "value": "Animación · Drama",
-      "image": "https://images.justwatch.com/poster/358356623/s332/fool-night.jpg",
+      "title": "Give Me Some Sugah",
+      "value": "Película · Comedia",
+      "image": "https://media.themoviedb.org/t/p/w500/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
       "app": "com.netflix.ninja"
     },
     {
       "subtitle": "Hoy en Prime Video",
-      "title": "Blade Runner 2099",
-      "value": "Serie · Ciencia ficción",
-      "image": "https://images.justwatch.com/poster/347616853/s332/blade-runner-2099.jpg",
+      "title": "Runner",
+      "value": "Película · Acción",
+      "image": "https://media.themoviedb.org/t/p/w500/uxCaBoYXsDC4A0SqTm3SISj0OwK.jpg",
       "app": "com.amazon.amazonvideo.livingroom"
     },
     {
       "subtitle": "Hoy en YouTube",
-      "title": "The Pitt Season 3 Trailer",
-      "value": "Tendencia en Colombia",
-      "image": "https://i.ytimg.com/vi/uGHNo4WRhe8/hqdefault.jpg",
+      "title": "Plegaria Rodolfo Aicardi",
+      "value": "Oficial - Música",
+      "image": "https://i.ytimg.com/vi/ZCOYE6I7BKo/hqdefault.jpg",
       "app": "com.google.android.youtube.tv"
     },
     {
-      "subtitle": "IA · Infobae",
+      "subtitle": "IA · Anthropic",
       "title": "Anthropic lanza Opus 5.6",
-      "url": "https://www.infobae.com/america/agencias/2026/12/22/anthropic-lanza-opus-56-y-sonnet-56-con-un-salto-en-rendimiento-aunque-limita-investigar-el-preentrenamiento-de-ia/",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
       "who": [
         "kike"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "IA · Listín Diario",
-      "title": "2026: año de agentes IA en orgs",
-      "url": "https://listindiario.com/las-mundiales/20251216/2026-sera-ano-agentes-ia-intengren-manera-profunda-organizaciones-google-cloud_886375.html",
+      "subtitle": "IA · Euronews",
+      "title": "Rusia usa IA para influencia",
+      "url": "https://es.euronews.com/video/2026/12/22/el-kremlin-engano-a-la-ia-las-novedosas-tacticas-que-empleo-rusia-para-influir-en-las-elec",
       "who": [
         "kike"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "Mundo · Infobae",
-      "title": "13 muertos en bombardeo en Saná",
-      "url": "https://www.infobae.com/america/agencias/2026/12/22/al-menos-13-muertos-en-un-bombardeo-atribuido-a-asaudi-en-un-campamento-al-norte-de-sana/",
+      "subtitle": "Mundo · Euronews",
+      "title": "Serbia: 20 muertos en explosión",
+      "url": "https://es.euronews.com/video/2026/12/22/serbia-eleva-a-20-los-muertos-por-las-explosiones-en-una-fabrica-de-municiones",
       "who": [
         "ehilin"
       ],
@@ -70,8 +70,8 @@
     },
     {
       "subtitle": "Mundo · Euronews",
-      "title": "Macron propone misión post-FINUL",
-      "url": "https://www.euronews.com/2026/12/21/macron-calls-for-new-multinational-mission-in-southern-lebanon-as-he-visits-french-troops",
+      "title": "Condenan médicos de Maradona",
+      "url": "https://www.euronews.com/2026/12/22/maradonas-personal-doctor-sentenced-to-10-years-in-prison",
       "who": [
         "ehilin"
       ],
