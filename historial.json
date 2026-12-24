@@ -1,12 +1,5 @@
 [
   {
-    "fecha": "2026-11-23",
-    "fuente": "respaldo",
-    "netflix": "Godzilla Minus One",
-    "prime": "El Señor de los Anillos: Los Anillos de…",
-    "youtube": "Don Omar - Virtual Diva"
-  },
-  {
     "fecha": "2026-11-24",
     "fuente": "respaldo",
     "netflix": "El Novato",
@@ -487,6 +480,26 @@
     "noticias_mundo": [
       "Serbia: 20 muertos en explosión",
       "Condenan médicos de Maradona"
+    ]
+  },
+  {
+    "fecha": "2026-12-24",
+    "fuente": "claude",
+    "mensaje_ehilin": "Preciosa, hoy elijo tu risa.",
+    "mensaje_kike": "Hoy multiplico impacto sin pausa",
+    "netflix": "Emily en París · T6",
+    "netflix_por_que": "El cierre de la serie en Nochebuena, perfecto para cerrar el año en pareja.",
+    "prime": "The Man with the Bag",
+    "prime_por_que": "Schwarzenegger como Santa hace una comedia navideña apta para los dos.",
+    "youtube": "Imitadora · Romeo Santos",
+    "youtube_por_que": "Canción oficial en trend #1 de Colombia hoy, perfecta en el TV.",
+    "noticias_ia": [
+      "Opus 5.6: Anthropic refuerza IA",
+      "GPT-6.3 Astra ya disponible"
+    ],
+    "noticias_mundo": [
+      "Tregua navideña Rusia-Ucrania",
+      "Trump acelera negociación de paz"
     ]
   }
 ]

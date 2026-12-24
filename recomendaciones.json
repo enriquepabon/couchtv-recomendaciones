@@ -1,9 +1,9 @@
 {
-  "fecha": "2026-12-23",
+  "fecha": "2026-12-24",
   "fuente": "claude",
   "cards": [
     {
-      "title": "Preciosa, tu sonrisa es mi paz.",
+      "title": "Preciosa, hoy elijo tu risa.",
       "subtitle": "De tu esposo Enrique",
       "who": [
         "ehilin"
@@ -12,7 +12,7 @@
       "style": "note"
     },
     {
-      "title": "Atrae dinero, fama y plenitud.",
+      "title": "Hoy multiplico impacto sin pausa",
       "subtitle": "Para ti, Kike, cada día",
       "who": [
         "kike"
@@ -22,28 +22,28 @@
     },
     {
       "subtitle": "Hoy en Netflix",
-      "title": "Give Me Some Sugah",
-      "value": "Película · Comedia",
-      "image": "https://media.themoviedb.org/t/p/w500/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
+      "title": "Emily en París · T6",
+      "value": "Serie · Romántica",
+      "image": "https://dnm.nflximg.net/api/v6/a01MIaQTUgSJoLaS_OCn68Eg3hU/AAAAQdv5km5gsu3SMKftkIz_-HPHJDa08C2ZgKTYjc1lI053DpsNAKW9M5k9D_F8bWJ8J4HU1JOwB7yo8M9wADIdoumvpNJuvpGYggQxR3ld3WBirbl9PEeGIe4_eQsL1OYZtogjn3LojVfzi_vsrhvOOLAk.jpg?r=4b0",
       "app": "com.netflix.ninja"
     },
     {
       "subtitle": "Hoy en Prime Video",
-      "title": "Runner",
-      "value": "Película · Acción",
-      "image": "https://media.themoviedb.org/t/p/w500/uxCaBoYXsDC4A0SqTm3SISj0OwK.jpg",
+      "title": "The Man with the Bag",
+      "value": "Película · Comedia",
+      "image": "https://m.media-amazon.com/images/S/pv-target-images/db48d0e0dddb9a33e4617b5a06fb918e4a7e99de17bcb5e659142e828c0eda6c._BR-6_AC_SX600_FMpng_.png",
       "app": "com.amazon.amazonvideo.livingroom"
     },
     {
       "subtitle": "Hoy en YouTube",
-      "title": "Plegaria Rodolfo Aicardi",
-      "value": "Oficial - Música",
-      "image": "https://i.ytimg.com/vi/ZCOYE6I7BKo/hqdefault.jpg",
+      "title": "Imitadora · Romeo Santos",
+      "value": "Tendencia en Colombia",
+      "image": "https://i.ytimg.com/vi/5_nprS20ihY/hqdefault.jpg",
       "app": "com.google.android.youtube.tv"
     },
     {
       "subtitle": "IA · Anthropic",
-      "title": "Anthropic lanza Opus 5.6",
+      "title": "Opus 5.6: Anthropic refuerza IA",
       "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
       "who": [
         "kike"
@@ -51,27 +51,27 @@
       "tipo": "noticia"
     },
     {
-      "subtitle": "IA · Euronews",
-      "title": "Rusia usa IA para influencia",
-      "url": "https://es.euronews.com/video/2026/12/22/el-kremlin-engano-a-la-ia-las-novedosas-tacticas-que-empleo-rusia-para-influir-en-las-elec",
+      "subtitle": "IA · OpenAI",
+      "title": "GPT-6.3 Astra ya disponible",
+      "url": "https://platform.openai.com/docs/models",
       "who": [
         "kike"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "Mundo · Euronews",
-      "title": "Serbia: 20 muertos en explosión",
-      "url": "https://es.euronews.com/video/2026/12/22/serbia-eleva-a-20-los-muertos-por-las-explosiones-en-una-fabrica-de-municiones",
+      "subtitle": "Mundo · El Mundo",
+      "title": "Tregua navideña Rusia-Ucrania",
+      "url": "https://www.elmundo.es/internacional/2026/12/23/6b2be3eefdddff9f458b45b2.html",
       "who": [
         "ehilin"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "Mundo · Euronews",
-      "title": "Condenan médicos de Maradona",
-      "url": "https://www.euronews.com/2026/12/22/maradonas-personal-doctor-sentenced-to-10-years-in-prison",
+      "subtitle": "Mundo · DW",
+      "title": "Trump acelera negociación de paz",
+      "url": "https://www.dw.com/es/ucrania-y-rusia-inician-la-tregua-navide%C3%B1a-tras-bombardeos-rusos/a-80290295",
       "who": [
         "ehilin"
       ],
