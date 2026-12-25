@@ -1,12 +1,5 @@
 [
   {
-    "fecha": "2026-11-24",
-    "fuente": "respaldo",
-    "netflix": "El Novato",
-    "prime": "El Señor de los Anillos: Los Anillos de…",
-    "youtube": "Don Omar - Dile Old School Reggaeton"
-  },
-  {
     "fecha": "2026-11-25",
     "fuente": "respaldo",
     "netflix": "El joven Sheldon",
@@ -500,6 +493,26 @@
     "noticias_mundo": [
       "Tregua navideña Rusia-Ucrania",
       "Trump acelera negociación de paz"
+    ]
+  },
+  {
+    "fecha": "2026-12-25",
+    "fuente": "claude",
+    "mensaje_ehilin": "Preciosa, hoy elijo tu risa",
+    "mensaje_kike": "Hoy multiplico mi poder sin pausa",
+    "netflix": "Dulce destino",
+    "netflix_por_que": "Inspiradora: mujer que abre pastelería; Taraji P. Henson es excelente",
+    "prime": "Passenger",
+    "prime_por_que": "Suspenso sobrenatural: pareja atrapada con presencia demoníaca",
+    "youtube": "José Feliciano - Feliz Navidad",
+    "youtube_por_que": "Himno perfecto para la noche de Navidad en familia",
+    "noticias_ia": [
+      "Claude 5.6 y Sonnet 5.6 sin aumento de…",
+      "Google mejora Gemini con actualizacione…"
+    ],
+    "noticias_mundo": [
+      "Tregua de Navidad en Ucrania sin certez…",
+      "Trump evalúa respuesta a Irán sin plane…"
     ]
   }
 ]

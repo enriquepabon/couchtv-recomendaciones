@@ -1,9 +1,9 @@
 {
-  "fecha": "2026-12-24",
+  "fecha": "2026-12-25",
   "fuente": "claude",
   "cards": [
     {
-      "title": "Preciosa, hoy elijo tu risa.",
+      "title": "Preciosa, hoy elijo tu risa",
       "subtitle": "De tu esposo Enrique",
       "who": [
         "ehilin"
@@ -12,7 +12,7 @@
       "style": "note"
     },
     {
-      "title": "Hoy multiplico impacto sin pausa",
+      "title": "Hoy multiplico mi poder sin pausa",
       "subtitle": "Para ti, Kike, cada día",
       "who": [
         "kike"
@@ -22,28 +22,28 @@
     },
     {
       "subtitle": "Hoy en Netflix",
-      "title": "Emily en París · T6",
-      "value": "Serie · Romántica",
-      "image": "https://dnm.nflximg.net/api/v6/a01MIaQTUgSJoLaS_OCn68Eg3hU/AAAAQdv5km5gsu3SMKftkIz_-HPHJDa08C2ZgKTYjc1lI053DpsNAKW9M5k9D_F8bWJ8J4HU1JOwB7yo8M9wADIdoumvpNJuvpGYggQxR3ld3WBirbl9PEeGIe4_eQsL1OYZtogjn3LojVfzi_vsrhvOOLAk.jpg?r=4b0",
+      "title": "Dulce destino",
+      "value": "Película · Drama",
+      "image": "https://occ-0-2433-2430.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABWjFrR7yej6cJL2xe2Ix9fFQDCO8PwJ-lJcZc8-C0p6sRC2zIR-rZQh5yfBKLFlcewBhWahLGd52L6VuXfhqLscEuqWHuP3mR8VG.webp?r=2ba",
       "app": "com.netflix.ninja"
     },
     {
       "subtitle": "Hoy en Prime Video",
-      "title": "The Man with the Bag",
-      "value": "Película · Comedia",
+      "title": "Passenger",
+      "value": "Película · Thriller",
       "image": "https://m.media-amazon.com/images/S/pv-target-images/db48d0e0dddb9a33e4617b5a06fb918e4a7e99de17bcb5e659142e828c0eda6c._BR-6_AC_SX600_FMpng_.png",
       "app": "com.amazon.amazonvideo.livingroom"
     },
     {
       "subtitle": "Hoy en YouTube",
-      "title": "Imitadora · Romeo Santos",
-      "value": "Tendencia en Colombia",
-      "image": "https://i.ytimg.com/vi/5_nprS20ihY/hqdefault.jpg",
+      "title": "José Feliciano - Feliz Navidad",
+      "value": "Clásico navideño",
+      "image": "https://i.ytimg.com/vi/REXBsF-rAl4/hqdefault.jpg",
       "app": "com.google.android.youtube.tv"
     },
     {
       "subtitle": "IA · Anthropic",
-      "title": "Opus 5.6: Anthropic refuerza IA",
+      "title": "Claude 5.6 y Sonnet 5.6 sin aumento de…",
       "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
       "who": [
         "kike"
@@ -51,27 +51,27 @@
       "tipo": "noticia"
     },
     {
-      "subtitle": "IA · OpenAI",
-      "title": "GPT-6.3 Astra ya disponible",
-      "url": "https://platform.openai.com/docs/models",
+      "subtitle": "IA · Google AI Blog",
+      "title": "Google mejora Gemini con actualizacione…",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
       "who": [
         "kike"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "Mundo · El Mundo",
-      "title": "Tregua navideña Rusia-Ucrania",
-      "url": "https://www.elmundo.es/internacional/2026/12/23/6b2be3eefdddff9f458b45b2.html",
+      "subtitle": "Mundo · DW",
+      "title": "Tregua de Navidad en Ucrania sin certez…",
+      "url": "https://www.dw.com/es/tregua-de-navidad-en-ucrania-un-respiro-breve-con-expectativas-bajas/a-80289718",
       "who": [
         "ehilin"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "Mundo · DW",
-      "title": "Trump acelera negociación de paz",
-      "url": "https://www.dw.com/es/ucrania-y-rusia-inician-la-tregua-navide%C3%B1a-tras-bombardeos-rusos/a-80290295",
+      "subtitle": "Mundo · Telemundo",
+      "title": "Trump evalúa respuesta a Irán sin plane…",
+      "url": "https://www.telemundo.com/noticias/noticias-telemundo/politica/video/las-5-noticias-de-politica-esta-semana-23-de-diciembre-de-2026-tmvo13257481",
       "who": [
         "ehilin"
       ],
