@@ -1,9 +1,9 @@
 {
-  "fecha": "2026-12-25",
+  "fecha": "2026-12-26",
   "fuente": "claude",
   "cards": [
     {
-      "title": "Preciosa, hoy elijo tu risa",
+      "title": "Mi amor, tu luz en mi oscuridad",
       "subtitle": "De tu esposo Enrique",
       "who": [
         "ehilin"
@@ -12,7 +12,7 @@
       "style": "note"
     },
     {
-      "title": "Hoy multiplico mi poder sin pausa",
+      "title": "Hoy genero riqueza sin límite",
       "subtitle": "Para ti, Kike, cada día",
       "who": [
         "kike"
@@ -22,9 +22,9 @@
     },
     {
       "subtitle": "Hoy en Netflix",
-      "title": "Dulce destino",
-      "value": "Película · Drama",
-      "image": "https://occ-0-2433-2430.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABWjFrR7yej6cJL2xe2Ix9fFQDCO8PwJ-lJcZc8-C0p6sRC2zIR-rZQh5yfBKLFlcewBhWahLGd52L6VuXfhqLscEuqWHuP3mR8VG.webp?r=2ba",
+      "title": "En diciembre llegaban brisas",
+      "value": "Serie · Drama",
+      "image": "https://pics.filmaffinity.com/en_diciembre_llegaban_las_brisas-415271595-mmed.jpg",
       "app": "com.netflix.ninja"
     },
     {
@@ -36,42 +36,42 @@
     },
     {
       "subtitle": "Hoy en YouTube",
-      "title": "José Feliciano - Feliz Navidad",
-      "value": "Clásico navideño",
-      "image": "https://i.ytimg.com/vi/REXBsF-rAl4/hqdefault.jpg",
+      "title": "Diomedes Díaz - Mensaje Navidad",
+      "value": "Música · Navidad",
+      "image": "https://i.ytimg.com/vi/wxW-n1xEZA0/hqdefault.jpg",
       "app": "com.google.android.youtube.tv"
     },
     {
-      "subtitle": "IA · Anthropic",
-      "title": "Claude 5.6 y Sonnet 5.6 sin aumento de…",
-      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "subtitle": "IA · Artificial Analysis",
+      "title": "Claude Opus 5.6 líder en benchmarks",
+      "url": "https://ia2050.com/benchmarks-ia-23-diciembre-2026-claude-opus-5-6/",
       "who": [
         "kike"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "IA · Google AI Blog",
-      "title": "Google mejora Gemini con actualizacione…",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "subtitle": "IA · Instagram",
+      "title": "Anthropic se cotiza en Nasdaq-100",
+      "url": "https://www.instagram.com/reel/DhOpP-9TxyV/",
       "who": [
         "kike"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "Mundo · DW",
-      "title": "Tregua de Navidad en Ucrania sin certez…",
-      "url": "https://www.dw.com/es/tregua-de-navidad-en-ucrania-un-respiro-breve-con-expectativas-bajas/a-80289718",
+      "subtitle": "Mundo · Euronews",
+      "title": "Rusia reanuda ataques sobre Kiev",
+      "url": "https://es.euronews.com/2026/12/26/rusia-lanza-misiles-balisticos-contra-kiev-tras-el-fin-de-la-tregua-de-navidad",
       "who": [
         "ehilin"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "Mundo · Telemundo",
-      "title": "Trump evalúa respuesta a Irán sin plane…",
-      "url": "https://www.telemundo.com/noticias/noticias-telemundo/politica/video/las-5-noticias-de-politica-esta-semana-23-de-diciembre-de-2026-tmvo13257481",
+      "subtitle": "Mundo · La Nación",
+      "title": "2026 cierra con conflictos globales",
+      "url": "https://www.lanacion.com.py/mundo/2026/12/25/diez-acontecimientos-que-marcaron-el-2026-guerras-crisis-politicas-y-avances-tecnologicos/",
       "who": [
         "ehilin"
       ],

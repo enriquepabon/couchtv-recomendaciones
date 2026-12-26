@@ -1,12 +1,5 @@
 [
   {
-    "fecha": "2026-11-25",
-    "fuente": "respaldo",
-    "netflix": "El joven Sheldon",
-    "prime": "El Señor de los Anillos: Los Anillos de…",
-    "youtube": "Beéle - Quédate"
-  },
-  {
     "fecha": "2026-11-26",
     "fuente": "respaldo",
     "mensaje_ehilin": "Juntos todo es posible",
@@ -513,6 +506,24 @@
     "noticias_mundo": [
       "Tregua de Navidad en Ucrania sin certez…",
       "Trump evalúa respuesta a Irán sin plane…"
+    ]
+  },
+  {
+    "fecha": "2026-12-26",
+    "fuente": "claude",
+    "mensaje_ehilin": "Mi amor, tu luz en mi oscuridad",
+    "mensaje_kike": "Hoy genero riqueza sin límite",
+    "netflix": "En diciembre llegaban brisas",
+    "netflix_por_que": "serie colombiana reciente que retrata la sociedad barranquillera con humor y drama, perfecta para disfrutar en familia",
+    "youtube": "Diomedes Díaz - Mensaje Navidad",
+    "youtube_por_que": "artista vallenato ícono de Colombia, trending hoy; música tradicional navideña",
+    "noticias_ia": [
+      "Claude Opus 5.6 líder en benchmarks",
+      "Anthropic se cotiza en Nasdaq-100"
+    ],
+    "noticias_mundo": [
+      "Rusia reanuda ataques sobre Kiev",
+      "2026 cierra con conflictos globales"
     ]
   }
 ]
