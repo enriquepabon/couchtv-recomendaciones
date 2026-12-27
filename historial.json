@@ -1,14 +1,5 @@
 [
   {
-    "fecha": "2026-11-26",
-    "fuente": "respaldo",
-    "mensaje_ehilin": "Juntos todo es posible",
-    "mensaje_kike": "Las puertas se abren para mí",
-    "netflix": "Los diarios de la boticaria",
-    "prime": "El Señor de los Anillos: Los Anillos de…",
-    "youtube": "Feid, Snoop Dogg - GRACIAS X TODO"
-  },
-  {
     "fecha": "2026-11-27",
     "fuente": "claude",
     "mensaje_ehilin": "Preciosa, contigo mi casa es hogar.",
@@ -524,6 +515,22 @@
     "noticias_mundo": [
       "Rusia reanuda ataques sobre Kiev",
       "2026 cierra con conflictos globales"
+    ]
+  },
+  {
+    "fecha": "2026-12-27",
+    "fuente": "claude",
+    "mensaje_ehilin": "Preciosa, mi eternidad eres tú",
+    "mensaje_kike": "Hoy multiplico mi poder sin límite",
+    "youtube": "Todo Lo Fue - Lenin Ramírez",
+    "youtube_por_que": "Video musical oficial #1 en Colombia 2026; la mejor música mexicana, calidad de producción, perfecta para el TV",
+    "noticias_ia": [
+      "OpenAI: modelos avanzaron 22 puntos",
+      "Fable 5.2 y GPT-6.2 lideran dic"
+    ],
+    "noticias_mundo": [
+      "Rusia reanuda bombardeos en Kiev",
+      "Ecuador: 17 muertos por lluvias"
     ]
   }
 ]

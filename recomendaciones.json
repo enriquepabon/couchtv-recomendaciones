@@ -1,9 +1,9 @@
 {
-  "fecha": "2026-12-26",
+  "fecha": "2026-12-27",
   "fuente": "claude",
   "cards": [
     {
-      "title": "Mi amor, tu luz en mi oscuridad",
+      "title": "Preciosa, mi eternidad eres tú",
       "subtitle": "De tu esposo Enrique",
       "who": [
         "ehilin"
@@ -12,7 +12,7 @@
       "style": "note"
     },
     {
-      "title": "Hoy genero riqueza sin límite",
+      "title": "Hoy multiplico mi poder sin límite",
       "subtitle": "Para ti, Kike, cada día",
       "who": [
         "kike"
@@ -36,42 +36,42 @@
     },
     {
       "subtitle": "Hoy en YouTube",
-      "title": "Diomedes Díaz - Mensaje Navidad",
-      "value": "Música · Navidad",
-      "image": "https://i.ytimg.com/vi/wxW-n1xEZA0/hqdefault.jpg",
+      "title": "Todo Lo Fue - Lenin Ramírez",
+      "value": "Tendencia en Colombia",
+      "image": "https://i.ytimg.com/vi/kwwdY1bp-Ck/hqdefault.jpg",
       "app": "com.google.android.youtube.tv"
     },
     {
-      "subtitle": "IA · Artificial Analysis",
-      "title": "Claude Opus 5.6 líder en benchmarks",
-      "url": "https://ia2050.com/benchmarks-ia-23-diciembre-2026-claude-opus-5-6/",
+      "subtitle": "IA · Growclub",
+      "title": "OpenAI: modelos avanzaron 22 puntos",
+      "url": "https://growclub.io/tecnologia/openai-dice-que-las-capacidades-de-la-ia-avanzaron-22-puntos-en-2026",
       "who": [
         "kike"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "IA · Instagram",
-      "title": "Anthropic se cotiza en Nasdaq-100",
-      "url": "https://www.instagram.com/reel/DhOpP-9TxyV/",
+      "subtitle": "IA · Slash Digital",
+      "title": "Fable 5.2 y GPT-6.2 lideran dic",
+      "url": "https://slash-digital.io/insights/ai-models-2026/",
       "who": [
         "kike"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "Mundo · Euronews",
-      "title": "Rusia reanuda ataques sobre Kiev",
-      "url": "https://es.euronews.com/2026/12/26/rusia-lanza-misiles-balisticos-contra-kiev-tras-el-fin-de-la-tregua-de-navidad",
+      "subtitle": "Mundo · CNN Español",
+      "title": "Rusia reanuda bombardeos en Kiev",
+      "url": "https://cnnespanol.cnn.com/2026/12/26/mundo/rusia-ucrania-misiles-drones-tregua-navidad-trax",
       "who": [
         "ehilin"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "Mundo · La Nación",
-      "title": "2026 cierra con conflictos globales",
-      "url": "https://www.lanacion.com.py/mundo/2026/12/25/diez-acontecimientos-que-marcaron-el-2026-guerras-crisis-politicas-y-avances-tecnologicos/",
+      "subtitle": "Mundo · CNN Español",
+      "title": "Ecuador: 17 muertos por lluvias",
+      "url": "https://cnnespanol.cnn.com/2026/12/26/latinoamerica/lluvias-nochebuena-navidad-17-muertos-ecuador-refineria-reux",
       "who": [
         "ehilin"
       ],
