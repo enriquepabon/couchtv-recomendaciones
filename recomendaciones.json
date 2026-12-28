@@ -1,9 +1,9 @@
 {
-  "fecha": "2026-12-27",
+  "fecha": "2026-12-28",
   "fuente": "claude",
   "cards": [
     {
-      "title": "Preciosa, mi eternidad eres tú",
+      "title": "Preciosa, eres mi brújula",
       "subtitle": "De tu esposo Enrique",
       "who": [
         "ehilin"
@@ -12,7 +12,7 @@
       "style": "note"
     },
     {
-      "title": "Hoy multiplico mi poder sin límite",
+      "title": "Hoy multiplico riqueza sin",
       "subtitle": "Para ti, Kike, cada día",
       "who": [
         "kike"
@@ -22,47 +22,47 @@
     },
     {
       "subtitle": "Hoy en Netflix",
-      "title": "En diciembre llegaban brisas",
-      "value": "Serie · Drama",
-      "image": "https://pics.filmaffinity.com/en_diciembre_llegaban_las_brisas-415271595-mmed.jpg",
+      "title": "Mortal Kombat II",
+      "value": "Película · Acción",
+      "image": "https://image.tmdb.org/t/p/original/niXSl8jLAZu9fL1ywfNyLGCRXLh.jpg",
       "app": "com.netflix.ninja"
     },
     {
       "subtitle": "Hoy en Prime Video",
-      "title": "Passenger",
-      "value": "Película · Thriller",
-      "image": "https://m.media-amazon.com/images/S/pv-target-images/db48d0e0dddb9a33e4617b5a06fb918e4a7e99de17bcb5e659142e828c0eda6c._BR-6_AC_SX600_FMpng_.png",
+      "title": "Mortal Kombat II",
+      "value": "Película · Acción",
+      "image": "https://image.tmdb.org/t/p/original/niXSl8jLAZu9fL1ywfNyLGCRXLh.jpg",
       "app": "com.amazon.amazonvideo.livingroom"
     },
     {
       "subtitle": "Hoy en YouTube",
-      "title": "Todo Lo Fue - Lenin Ramírez",
+      "title": "Cosculluela - Santa Cos 2026",
       "value": "Tendencia en Colombia",
-      "image": "https://i.ytimg.com/vi/kwwdY1bp-Ck/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/mpY1sozoM7c/hqdefault.jpg",
       "app": "com.google.android.youtube.tv"
     },
     {
-      "subtitle": "IA · Growclub",
-      "title": "OpenAI: modelos avanzaron 22 puntos",
-      "url": "https://growclub.io/tecnologia/openai-dice-que-las-capacidades-de-la-ia-avanzaron-22-puntos-en-2026",
+      "subtitle": "IA · Anthropic",
+      "title": "Claude Opus 5.6 y Sonnet 5.6",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
       "who": [
         "kike"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "IA · Slash Digital",
-      "title": "Fable 5.2 y GPT-6.2 lideran dic",
-      "url": "https://slash-digital.io/insights/ai-models-2026/",
+      "subtitle": "IA · OpenAI",
+      "title": "OpenAI lanza GPT-6.3 Astra",
+      "url": "https://openai.com/index/gpt-6-3-astra",
       "who": [
         "kike"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "Mundo · CNN Español",
-      "title": "Rusia reanuda bombardeos en Kiev",
-      "url": "https://cnnespanol.cnn.com/2026/12/26/mundo/rusia-ucrania-misiles-drones-tregua-navidad-trax",
+      "subtitle": "Mundo · Reuters",
+      "title": "Sheikh Hasina intenta regreso",
+      "url": "https://www.reuters.com/world/asia-pacific/ousted-bangladeshi-pm-hasina-return-december-28-party-says-2026-12-25/",
       "who": [
         "ehilin"
       ],
@@ -70,8 +70,8 @@
     },
     {
       "subtitle": "Mundo · CNN Español",
-      "title": "Ecuador: 17 muertos por lluvias",
-      "url": "https://cnnespanol.cnn.com/2026/12/26/latinoamerica/lluvias-nochebuena-navidad-17-muertos-ecuador-refineria-reux",
+      "title": "Trump amenaza intervención Cuba",
+      "url": "https://cnnespanol.cnn.com/2026/12/28/entretenimiento/estrenos-streaming-diciembre-2026-netflix-hbo-orix",
       "who": [
         "ehilin"
       ],

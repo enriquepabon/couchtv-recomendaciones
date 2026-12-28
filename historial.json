@@ -1,25 +1,5 @@
 [
   {
-    "fecha": "2026-11-27",
-    "fuente": "claude",
-    "mensaje_ehilin": "Preciosa, contigo mi casa es hogar.",
-    "mensaje_kike": "Construyo riqueza con cada decisión.",
-    "netflix": "The Gentlemen: La serie",
-    "netflix_por_que": "Serie de Guy Ritchie, con humor negro y enredos de mafia, entre las más vistas de Netflix en Colombia hoy y no repetida.",
-    "prime": "Vivir el momento",
-    "prime_por_que": "Drama romántico con Andrew Garfield y Florence Pugh, popular en Prime Video Colombia y buena opción para ver en pareja.",
-    "youtube": "Si No Te Hubieras Ido - M. A. Solís",
-    "youtube_por_que": "Balada romántica de Marco Antonio Solís que está en tendencias de Colombia hoy, tranquila para la sala.",
-    "noticias_ia": [
-      "Gemini 4 Neon reta a Claude",
-      "Anthropic ya cotiza en el Nasdaq"
-    ],
-    "noticias_mundo": [
-      "Trump pide a Putin frenar agresión",
-      "Petro y denuncias de intento de fraude"
-    ]
-  },
-  {
     "fecha": "2026-11-28",
     "fuente": "claude",
     "mensaje_ehilin": "Preciosa, mi mejor plan es volver a ti.",
@@ -531,6 +511,26 @@
     "noticias_mundo": [
       "Rusia reanuda bombardeos en Kiev",
       "Ecuador: 17 muertos por lluvias"
+    ]
+  },
+  {
+    "fecha": "2026-12-28",
+    "fuente": "claude",
+    "mensaje_ehilin": "Preciosa, eres mi brújula",
+    "mensaje_kike": "Hoy multiplico riqueza sin",
+    "netflix": "Mortal Kombat II",
+    "netflix_por_que": "Estreno hoy: pelea épica con los campeones favoritos contra Shao Kahn, acción sin límites en pantalla grande",
+    "prime": "Mortal Kombat II",
+    "prime_por_que": "Estreno hoy en streaming: combates de artes marciales de fantasía épica para ver juntos en el TV",
+    "youtube": "Cosculluela - Santa Cos 2026",
+    "youtube_por_que": "Tema navideño en tendencia #1 hoy en Colombia: música fresca para cerrar el año en familia",
+    "noticias_ia": [
+      "Claude Opus 5.6 y Sonnet 5.6",
+      "OpenAI lanza GPT-6.3 Astra"
+    ],
+    "noticias_mundo": [
+      "Sheikh Hasina intenta regreso",
+      "Trump amenaza intervención Cuba"
     ]
   }
 ]
