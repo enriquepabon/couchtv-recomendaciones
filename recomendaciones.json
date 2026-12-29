@@ -1,9 +1,9 @@
 {
-  "fecha": "2026-12-28",
-  "fuente": "claude",
+  "fecha": "2026-12-29",
+  "fuente": "respaldo",
   "cards": [
     {
-      "title": "Preciosa, eres mi brújula",
+      "title": "Eres increíble, nunca lo olvides",
       "subtitle": "De tu esposo Enrique",
       "who": [
         "ehilin"
@@ -12,7 +12,7 @@
       "style": "note"
     },
     {
-      "title": "Hoy multiplico riqueza sin",
+      "title": "Hoy suelto el miedo y avanzo",
       "subtitle": "Para ti, Kike, cada día",
       "who": [
         "kike"
@@ -22,56 +22,56 @@
     },
     {
       "subtitle": "Hoy en Netflix",
-      "title": "Mortal Kombat II",
-      "value": "Película · Acción",
-      "image": "https://image.tmdb.org/t/p/original/niXSl8jLAZu9fL1ywfNyLGCRXLh.jpg",
+      "title": "From",
+      "value": "Serie · Drama",
+      "image": "https://images.justwatch.com/poster/348314593/s332/from.jpg",
       "app": "com.netflix.ninja"
     },
     {
       "subtitle": "Hoy en Prime Video",
-      "title": "Mortal Kombat II",
-      "value": "Película · Acción",
-      "image": "https://image.tmdb.org/t/p/original/niXSl8jLAZu9fL1ywfNyLGCRXLh.jpg",
+      "title": "El Señor de los Anillos: Los Anillos de…",
+      "value": "Serie · Drama",
+      "image": "https://images.justwatch.com/poster/301085330/s332/el-senor-de-los-anillos.jpg",
       "app": "com.amazon.amazonvideo.livingroom"
     },
     {
       "subtitle": "Hoy en YouTube",
-      "title": "Cosculluela - Santa Cos 2026",
+      "title": "Anuel AA - NEBLINA 🌬️❄️ | R.H.L.M 2",
       "value": "Tendencia en Colombia",
-      "image": "https://i.ytimg.com/vi/mpY1sozoM7c/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/r39o2_VWbNY/hqdefault.jpg",
       "app": "com.google.android.youtube.tv"
     },
     {
-      "subtitle": "IA · Anthropic",
-      "title": "Claude Opus 5.6 y Sonnet 5.6",
-      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "subtitle": "IA · Ámbito Jurídico",
+      "title": "‘Prompt injection’: ¿Es seguro confiar…",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRmxRaTBMYkdaZUJlazh1aENmdlcxVTlYbENXQkcyancxMUZTODZoVzdUb3VhRE8zVGdmOWFrdmxxMU52NnpuaHZNaDY4a0l6a0c5VjJiRERpQXFiZmZkaUJvN295RngxaUh0YW0yYURQcENzbW45UGdXVHpXb2RNUi1hN3NFdzVKeTBoNEFnNVZaTGZKWGR5VmdSNG5LdDdqX0NRRzlPeVA3T1Ni?oc=5",
       "who": [
         "kike"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "IA · OpenAI",
-      "title": "OpenAI lanza GPT-6.3 Astra",
-      "url": "https://openai.com/index/gpt-6-3-astra",
+      "subtitle": "IA · Caracol Radio",
+      "title": "D-Gart, empresa que vende arte como pub…",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMURQX3JuakR1SHZQVkZJeEoyUHZOYUZtdkh3RWFjZUtETnh2QmF6QkdScnI5WEJOaFByNDlhQkRHWXdJU1U5cHhyeURiN3o0N2dkVmNMMkk2LThwXzNLRkp0SG0yNjhZSFdQTkYzUTRHUkNmLWFQcjdZWHdHYVJGOFhmdkhkcThydGIxTjNwNWtuNFViOVRjTGE0aWkxdk1zRVRsUHl1QzliQkZV0gHAAUFVX3lxTE55YUdlRDljdVRlMmc2djlLcjhrTTlQYldRVGxHNG1vUjBEZ3ZIRU42emxFUlp2amx1UlgxelJjQzJqMEVMQ2lXbHJDbjljZ0JIcHg2TlJjRnJoSnRYVktMbzFYT2xLQjFJYWZqd1BDaTJhSVRIUWw0b3Z2QmxiSHpMZTdXbncyVHV6TFF3TklfajdjVnlLSzNnMFdWUk8wTzBuWU9fd0hCZjctcEFKQ2dySWlVbWJVWXpDZjJWSlYxTQ?oc=5",
       "who": [
         "kike"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "Mundo · Reuters",
-      "title": "Sheikh Hasina intenta regreso",
-      "url": "https://www.reuters.com/world/asia-pacific/ousted-bangladeshi-pm-hasina-return-december-28-party-says-2026-12-25/",
+      "subtitle": "Mundo · Portafolio.co",
+      "title": "Videos del ataque a Cuba: así quedó la…",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOak9jbWdORFJXSzVyOXQxdHo1anlKdlZsWmhqWE12STBEczBIbVhxc3c4NmZTenpPTDQ5TUpGaVBiQXZTN3hGT3U1WjVSS01wTS02S2dZT1dfbHo2d2xyaVgwbVV1TVlhb3llVU9TWmFuMjFfamk3alBKN19qTlV2OEZucHVESkExelpzRFpGVkZ6TEZoR3huX2lxR2xFZG1QMjE0bU9FM3E5NXJSUW9vZUs2SlFmdWtHcGp1WFNIV1hUb3AzV2Q0WHQyUkhmYlFYSEYya21KVkFNQ28yaDU1RUg2YjBCLTBObUHSAe8BQVVfeXFMUHg4VHVHSnJqVVhDeEM1dlZpQjNBdkplazEyOHlhQk4xQ1R5WFlOcnRTOTR6V2otaU1iRVZObUsxYVJheW9ja0MwQkhGYTlNd0F2bFRNcUNFai1VRGJhQm5XVGozRVB2ZEo1WjJSTUhnNkk2V3JiSlQ0RzJ4dFY2bWRJZVFPMFl3T2JoZkZnZmlIUXlWYy1wX1FNYWdVWFZhV0dUUUUwX0xQQXpjczdxR2RJVklXZHV5cjFSbkpTTG5zRFhfUU5NRkFEMG1MaGFPaGJjMEdHWjJHZnpXaFhwenBqSUFBODliaUQ0SFRfZDg?oc=5",
       "who": [
         "ehilin"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "Mundo · CNN Español",
-      "title": "Trump amenaza intervención Cuba",
-      "url": "https://cnnespanol.cnn.com/2026/12/28/entretenimiento/estrenos-streaming-diciembre-2026-netflix-hbo-orix",
+      "subtitle": "Mundo · El Tiempo",
+      "title": "Así fue el impresionante homenaje de lo…",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQc0NKSWxqRmJHN0hFbjJMSFNDQU41alZRTDFKeXlKTk56bzdzNDk5Z3lRbW9QYnpGdUI1S1ZYVFkzSlJDZ2tBQmlOTGZBdlNxVG9xbFFZZkRib2MxMmowa1ZIUFFCdWxhT1JHejhvWXgzZzJBZGFuMUpUS2o1QXZSSWtTc1RkVzRCdTdXa1p5V25QNXNYOUpocUFUUVowbFREb1M1dF9nWkppX2FDMzFDaWVpYkpLeDktR3BCYV9yQWFwaE5BTXNQOWVtcFoxUVQ1b0k1MnlLRDY1RkIwYUYzbXBYUFFuSnUyOXNwNUJVaDNPN0NqS1BJVXNLdnlIbkxuVnpvRVhFVVh3YnpkbW8xa3dR?oc=5",
       "who": [
         "ehilin"
       ],
