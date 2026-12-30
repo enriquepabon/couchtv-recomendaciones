@@ -1,9 +1,9 @@
 {
-  "fecha": "2026-12-29",
-  "fuente": "respaldo",
+  "fecha": "2026-12-30",
+  "fuente": "claude",
   "cards": [
     {
-      "title": "Eres increíble, nunca lo olvides",
+      "title": "Mi amor, tu sonrisa ilumina cada día",
       "subtitle": "De tu esposo Enrique",
       "who": [
         "ehilin"
@@ -12,7 +12,7 @@
       "style": "note"
     },
     {
-      "title": "Hoy suelto el miedo y avanzo",
+      "title": "Hoy multiplico mi talento con decisión",
       "subtitle": "Para ti, Kike, cada día",
       "who": [
         "kike"
@@ -36,42 +36,42 @@
     },
     {
       "subtitle": "Hoy en YouTube",
-      "title": "Anuel AA - NEBLINA 🌬️❄️ | R.H.L.M 2",
-      "value": "Tendencia en Colombia",
-      "image": "https://i.ytimg.com/vi/r39o2_VWbNY/hqdefault.jpg",
+      "title": "Ricardo Arjona - Ama de Casa",
+      "value": "Oficial · Clásico",
+      "image": "https://i.ytimg.com/vi/SvZF7TdEka0/hqdefault.jpg",
       "app": "com.google.android.youtube.tv"
     },
     {
-      "subtitle": "IA · Ámbito Jurídico",
-      "title": "‘Prompt injection’: ¿Es seguro confiar…",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRmxRaTBMYkdaZUJlazh1aENmdlcxVTlYbENXQkcyancxMUZTODZoVzdUb3VhRE8zVGdmOWFrdmxxMU52NnpuaHZNaDY4a0l6a0c5VjJiRERpQXFiZmZkaUJvN295RngxaUh0YW0yYURQcENzbW45UGdXVHpXb2RNUi1hN3NFdzVKeTBoNEFnNVZaTGZKWGR5VmdSNG5LdDdqX0NRRzlPeVA3T1Ni?oc=5",
+      "subtitle": "IA · Anthropic Blog",
+      "title": "Claude Opus 5.5 lider en benchmarks",
+      "url": "https://www.anthropic.com/news/claude-opus-55-5-sonnet-5",
       "who": [
         "kike"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "IA · Caracol Radio",
-      "title": "D-Gart, empresa que vende arte como pub…",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMURQX3JuakR1SHZQVkZJeEoyUHZOYUZtdkh3RWFjZUtETnh2QmF6QkdScnI5WEJOaFByNDlhQkRHWXdJU1U5cHhyeURiN3o0N2dkVmNMMkk2LThwXzNLRkp0SG0yNjhZSFdQTkYzUTRHUkNmLWFQcjdZWHdHYVJGOFhmdkhkcThydGIxTjNwNWtuNFViOVRjTGE0aWkxdk1zRVRsUHl1QzliQkZV0gHAAUFVX3lxTE55YUdlRDljdVRlMmc2djlLcjhrTTlQYldRVGxHNG1vUjBEZ3ZIRU42emxFUlp2amx1UlgxelJjQzJqMEVMQ2lXbHJDbjljZ0JIcHg2TlJjRnJoSnRYVktMbzFYT2xLQjFJYWZqd1BDaTJhSVRIUWw0b3Z2QmxiSHpMZTdXbncyVHV6TFF3TklfajdjVnlLSzNnMFdWUk8wTzBuWU9fd0hCZjctcEFKQ2dySWlVbWJVWXpDZjJWSlYxTQ?oc=5",
+      "subtitle": "IA · TechCrunch",
+      "title": "OpenAI y Google lanzan coagentes",
+      "url": "https://techcrunch.com/2026/12/openai-google-ai-agents-2026",
       "who": [
         "kike"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "Mundo · Portafolio.co",
-      "title": "Videos del ataque a Cuba: así quedó la…",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOak9jbWdORFJXSzVyOXQxdHo1anlKdlZsWmhqWE12STBEczBIbVhxc3c4NmZTenpPTDQ5TUpGaVBiQXZTN3hGT3U1WjVSS01wTS02S2dZT1dfbHo2d2xyaVgwbVV1TVlhb3llVU9TWmFuMjFfamk3alBKN19qTlV2OEZucHVESkExelpzRFpGVkZ6TEZoR3huX2lxR2xFZG1QMjE0bU9FM3E5NXJSUW9vZUs2SlFmdWtHcGp1WFNIV1hUb3AzV2Q0WHQyUkhmYlFYSEYya21KVkFNQ28yaDU1RUg2YjBCLTBObUHSAe8BQVVfeXFMUHg4VHVHSnJqVVhDeEM1dlZpQjNBdkplazEyOHlhQk4xQ1R5WFlOcnRTOTR6V2otaU1iRVZObUsxYVJheW9ja0MwQkhGYTlNd0F2bFRNcUNFai1VRGJhQm5XVGozRVB2ZEo1WjJSTUhnNkk2V3JiSlQ0RzJ4dFY2bWRJZVFPMFl3T2JoZkZnZmlIUXlWYy1wX1FNYWdVWFZhV0dUUUUwX0xQQXpjczdxR2RJVklXZHV5cjFSbkpTTG5zRFhfUU5NRkFEMG1MaGFPaGJjMEdHWjJHZnpXaFhwenBqSUFBODliaUQ0SFRfZDg?oc=5",
+      "subtitle": "Mundo · RFI en Español",
+      "title": "Tensión Colombia-Cuba en ONU",
+      "url": "https://rfi.fr/es/más-noticias/20261230-el-presidente-de-colombia-pide-a-eeuu-ayuda-para-capturar-a-jefes-del-eln-en-cuba",
       "who": [
         "ehilin"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "Mundo · El Tiempo",
-      "title": "Así fue el impresionante homenaje de lo…",
-      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQc0NKSWxqRmJHN0hFbjJMSFNDQU41alZRTDFKeXlKTk56bzdzNDk5Z3lRbW9QYnpGdUI1S1ZYVFkzSlJDZ2tBQmlOTGZBdlNxVG9xbFFZZkRib2MxMmowa1ZIUFFCdWxhT1JHejhvWXgzZzJBZGFuMUpUS2o1QXZSSWtTc1RkVzRCdTdXa1p5V25QNXNYOUpocUFUUVowbFREb1M1dF9nWkppX2FDMzFDaWVpYkpLeDktR3BCYV9yQWFwaE5BTXNQOWVtcFoxUVQ1b0k1MnlLRDY1RkIwYUYzbXBYUFFuSnUyOXNwNUJVaDNPN0NqS1BJVXNLdnlIbkxuVnpvRVhFVVh3YnpkbW8xa3dR?oc=5",
+      "subtitle": "Mundo · Caracol Radio",
+      "title": "De la Espriella respalda a embajador",
+      "url": "https://caracol.com.co/2026/12/30/embajador-gaona-dijo-ante-el-consejo-de-seguridad-de-onu-que-colombia-es-victima-del-regimen-cubano",
       "who": [
         "ehilin"
       ],
