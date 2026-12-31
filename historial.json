@@ -1,23 +1,5 @@
 [
   {
-    "fecha": "2026-11-30",
-    "fuente": "claude",
-    "mensaje_ehilin": "Preciosa, contigo cada día es un regalo",
-    "mensaje_kike": "Hoy creo oportunidades sin límite",
-    "netflix": "Palacio",
-    "netflix_por_que": "El #1 en tendencias de Colombia ahora. Recrea la toma del Palacio de Justicia de 1985, con drama intenso y hechos que marcaron al país.",
-    "youtube": "Carin Leon - Primera Cita",
-    "youtube_por_que": "El #1 en tendencias hoy en Colombia. Canción oficial del artista mexicano, perfecta para disfrutar en el TV.",
-    "noticias_ia": [
-      "Meta lanza Muse, agente IA autónom.",
-      "Anthropic: Claude Ship revisa código"
-    ],
-    "noticias_mundo": [
-      "España gira a derecha; PP gana",
-      "Irán amenaza crisis económica"
-    ]
-  },
-  {
     "fecha": "2026-12-01",
     "fuente": "claude",
     "mensaje_ehilin": "Preciosa, tu amor es mi brújula",
@@ -520,5 +502,14 @@
       "Tensión Colombia-Cuba en ONU",
       "De la Espriella respalda a embajador"
     ]
+  },
+  {
+    "fecha": "2026-12-31",
+    "fuente": "respaldo",
+    "mensaje_ehilin": "Mi corazón es tuyo, hoy y siempre",
+    "mensaje_kike": "Hoy creo, mañana cosecho",
+    "netflix": "El cuerpo",
+    "prime": "El Señor de los Anillos: Los Anillos de…",
+    "youtube": "Romeo Santos - Que Se Mueran (432Hz)"
   }
 ]

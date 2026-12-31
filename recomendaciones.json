@@ -1,9 +1,9 @@
 {
-  "fecha": "2026-12-30",
-  "fuente": "claude",
+  "fecha": "2026-12-31",
+  "fuente": "respaldo",
   "cards": [
     {
-      "title": "Mi amor, tu sonrisa ilumina cada día",
+      "title": "Mi corazón es tuyo, hoy y siempre",
       "subtitle": "De tu esposo Enrique",
       "who": [
         "ehilin"
@@ -12,7 +12,7 @@
       "style": "note"
     },
     {
-      "title": "Hoy multiplico mi talento con decisión",
+      "title": "Hoy creo, mañana cosecho",
       "subtitle": "Para ti, Kike, cada día",
       "who": [
         "kike"
@@ -22,9 +22,9 @@
     },
     {
       "subtitle": "Hoy en Netflix",
-      "title": "From",
+      "title": "El cuerpo",
       "value": "Serie · Drama",
-      "image": "https://images.justwatch.com/poster/348314593/s332/from.jpg",
+      "image": "https://images.justwatch.com/poster/358375841/s332/the-body.jpg",
       "app": "com.netflix.ninja"
     },
     {
@@ -36,42 +36,42 @@
     },
     {
       "subtitle": "Hoy en YouTube",
-      "title": "Ricardo Arjona - Ama de Casa",
-      "value": "Oficial · Clásico",
-      "image": "https://i.ytimg.com/vi/SvZF7TdEka0/hqdefault.jpg",
+      "title": "Romeo Santos - Que Se Mueran (432Hz)",
+      "value": "Tendencia en Colombia",
+      "image": "https://i.ytimg.com/vi/YAlewspZ9q4/hqdefault.jpg",
       "app": "com.google.android.youtube.tv"
     },
     {
-      "subtitle": "IA · Anthropic Blog",
-      "title": "Claude Opus 5.5 lider en benchmarks",
-      "url": "https://www.anthropic.com/news/claude-opus-55-5-sonnet-5",
+      "subtitle": "IA · Ámbito Jurídico",
+      "title": "Inteligencia artificial en Colombia y d…",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcVNXSHJYLUQ2OEZxVllwY0NlTWJtYnpEdzRWQnd1ZTFFdXpwVFZGSUg4bi00OHp3dEJmQnhsYlo5NU92NTFBLUU4ZTNSTXlpTFV3MVdvWGNmUWZsYTJYYlFUSlI4XzZLcV81dWZQZGphRVQzUXZ6bXlyNG9iSENpUHE4NGI2WWFQelBPNUZ5bk1NUkdwMVhGcU5rYTF6OUQ3TzRhbXJWWTE5MWJxZmMtS1lBdkxNWEZpZEZ4WDcxeERNRklvM2Rn?oc=5",
       "who": [
         "kike"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "IA · TechCrunch",
-      "title": "OpenAI y Google lanzan coagentes",
-      "url": "https://techcrunch.com/2026/12/openai-google-ai-agents-2026",
+      "subtitle": "IA · Impacto TIC",
+      "title": "Inteligencia Artificial en 2027 según q…",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbDNmam9LSmxCQlAtZ2xzNjhqT05fM2VOTUNNQ3ZCSDhOamFvYS1fOWJ5OXI0cU1RS0loWl9YRW9rel9QUzBNeVQtTkdDQ2xwYzE3SVpSUl90UGJHdng1ekh2VDNqamtraVowWmpBRU80NTJLOF9vVnMxOTQzMU1LUUJWWlJsS2NkVHpSM1NHOGNGVnpOdFJ0UGlfS3cxQQ?oc=5",
       "who": [
         "kike"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "Mundo · RFI en Español",
-      "title": "Tensión Colombia-Cuba en ONU",
-      "url": "https://rfi.fr/es/más-noticias/20261230-el-presidente-de-colombia-pide-a-eeuu-ayuda-para-capturar-a-jefes-del-eln-en-cuba",
+      "subtitle": "Mundo · DW.com",
+      "title": "Trump, bajo presión en EE.UU. por su of…",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQT0dSLVZYOHJHYWE0SllLa2tJUWx2b29xM0ZnS29jVG9GYmNKeTF3MTFOU05fVUVHWUk0a1c1TG02VDM5TjlmVG5td2xlbTBTbzBzVmRsRUpxczNEQ2pnV2VtZ0gxM2xUWGlHNkJsY01NQm1EbDB2NkxEcWtGTXRWM0VXWU5ZcDRDS3pnX0hiZWtrNi0ySVNr0gGXAUFVX3lxTFB3ZmJNU01kM0VDd0JpeFJXOWUtV3Ezb2tlb3c3UXBoS3JkMVlWclJ0R3VBRElReUVDQnp5eE9pdDBscDFhaFBqYWtTZDJobTg1WGhXeWI2YWt2TkxqQWlNdUNSN2VJOEtYTGt0TTRUdHZLQjFrQTlGZ1FoVDJoOTZPNE9CU0tnSDFDWlJnSll1VXhjSXFySFU?oc=5",
       "who": [
         "ehilin"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "Mundo · Caracol Radio",
-      "title": "De la Espriella respalda a embajador",
-      "url": "https://caracol.com.co/2026/12/30/embajador-gaona-dijo-ante-el-consejo-de-seguridad-de-onu-que-colombia-es-victima-del-regimen-cubano",
+      "subtitle": "Mundo · El Colombiano",
+      "title": "Marco Rubio habló con el nieto de Raúl…",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSlkwak80Mm9DTEJzM3huVXZ4VW5VbUt1dHlFUmxrcGRsZXFBd2RmMXpzc1YyRXh2ZjhJQk5iLTBpQTJLSm8xY0FBU1VHRlZDQkt5NTFGM2k3cDh1NWJreGwwS284RXRxSXMxWC13ejdFNFNBYWM3ODI2dzlKa0R3eU5JVmctQ0RVeE9xQU80c3pKSWY0X3M0OUU4NWRKYm1U0gGmAUFVX3lxTFB4TkRqaVF5LTAxeDRSQzc1ZVdnYV8xUEhmN2Y1VFF0MktQQWlvNm9rTTNUSjVYcnMzc3Vpei1sTkxmWUdvNUtjZVBaUDcwNFZVbnpOWF85UUdFblotOVhsTmd2SWQ2Z0prdkMycU1obEktSFdoNHFkYUlKV3dha2JpVnZ1ZUNkU3dKQzRNaVVKU0FRRFd4cG45MFg2SHF4d3BXOElVQ0E?oc=5",
       "who": [
         "ehilin"
       ],
