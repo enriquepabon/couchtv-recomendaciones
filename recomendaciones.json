@@ -1,9 +1,9 @@
 {
-  "fecha": "2027-01-01",
+  "fecha": "2027-01-02",
   "fuente": "respaldo",
   "cards": [
     {
-      "title": "Ningún día es malo si estás tú",
+      "title": "Gracias por ser mi casa, mi amor",
       "subtitle": "De tu esposo Enrique",
       "who": [
         "ehilin"
@@ -12,7 +12,7 @@
       "style": "note"
     },
     {
-      "title": "La constancia me lleva a la cima",
+      "title": "El éxito ya viene en camino",
       "subtitle": "Para ti, Kike, cada día",
       "who": [
         "kike"
@@ -22,9 +22,9 @@
     },
     {
       "subtitle": "Hoy en Netflix",
-      "title": "En diciembre llegaban las brisas",
-      "value": "Serie · Drama",
-      "image": "https://images.justwatch.com/poster/357575031/s332/en-diciembre-llegaban-las-brisas.jpg",
+      "title": "Palacio",
+      "value": "Serie · Crimen",
+      "image": "https://images.justwatch.com/poster/357106986/s332/palacio.jpg",
       "app": "com.netflix.ninja"
     },
     {
@@ -36,24 +36,24 @@
     },
     {
       "subtitle": "Hoy en YouTube",
-      "title": "Vicente Fernandez - Sublime Mujer",
+      "title": "SONIC 4 LA PELÍCULA Tráiler Extendido E…",
       "value": "Tendencia en Colombia",
-      "image": "https://i.ytimg.com/vi/qVK23OUrQGM/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/o1q0l-jOoHA/hqdefault.jpg",
       "app": "com.google.android.youtube.tv"
     },
     {
-      "subtitle": "IA · Valora Analitik",
-      "title": "Entrevista | Así compite Getty Images c…",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQ0hiMl9NRFZBN09EeFFCZkdHd3poV080bVRjaXA4YlhjdTA2b21xRThrWHNnWHIySUJpZVp3Z25pMXV0Yjd5MXN0bEhYY1p4NXYwY1lJSW5GRGIwRG9DdWZ0d3d4RlFLT0JHbVpHbjZQUWpRdXgwdWxMbWFBMXVyMndfdUxxQdIBiwFBVV95cUxNZHFKcGJTSDlQbl95NUNWdFJjNEw1czcyTlVPQWJNd3dwZmlfTll1ZXpLSWhOS1U5ajdxSnlNMHpURS1NaVdVSHJ6WXlzV2VNVVJKU0F5WG9Qenh1Uzh6QktjaUhBNlhLd3d6V0lzWmxxZ0RBRXNldkVmSU85TUhHVDR0S0phYmktcG9V?oc=5",
+      "subtitle": "IA · OkDiario",
+      "title": "La psicología explica qué ocurre cuando…",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNLWdLYzI2dFRNNHNialFWd0laeGpXLVVXd1RzdnNjV0R5YVhka1BLN0QyTHkxQVNvdGhaMklqZXEza0FKV1pMNGN2b2RwRC1VYjd2c2xSOEh4VjBRNmJBUWF1OTIwcXJNWmEzc3RtODlkeVVhVmpaWEJYSDBzLVRiaDJLekFoeUdZeFpsTFZROVN1bm03aDRXV1hWRktYcS1NS1BzaWhMVHZwOEthZFdtTEZ1czZJenlub3ZUb1JCUzdvYUNnWHRXUmhkMk55bnVxRHM3VFQxUTdWZ0ZaWHhzUUdYRlJqTGPSAewBQVVfeXFMTXE3NmZWT3ZhOUVkdVdmZXMtYWJfOXBaeWY1QkFFZmE1RmJuZFMyczh6TmdYckFyR0hNQ3p3S1hLaE81cVZpNDR6RG5hQjkxSmh1a1cyQW5jQXgzeGtPZWJ0OElzQzZHcXNubHdiYmFDbGs4WFNhZXBtMHNNd25DMVZDa2FieF9RSE05emZvRUJpR1hCVWpYUGhJaFRDUzlobmpCVUxKVHpmbWFCZVZ3c3ZxLVRyaHpnMHBhWXo4bE1GSTFsUDNUZDNlTmxZNVRseFBxZmNEeHMyVE1hOWgtcENSaGZPUEYwZVlwRnk?oc=5",
       "who": [
         "kike"
       ],
       "tipo": "noticia"
     },
     {
-      "subtitle": "IA · Forbes Argentina",
-      "title": "McKinsey busca frenar el gasto desmedid…",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPc2lPb25ZYnZpa2ZMV3JZVnJsRkJvd2NxZTljQzY1bXdudTJFOUQzeVNSR2NCOVM0MEkyYTZtSmpkLUVFZzdFd21jZlUzWlJkYmxOYWQ4Y3VWdkRqaXdRSGp2bmN4Rm9RUV8wM2ctdTlXaTcxT29CMHh3SERBZWlTTjh3aGQ4WUZMMzBPcjNPNDhaWml3SFVvTUt5Qmo3bFkxamlySG9oNG1EODlUdmZMcl9OSWJKUjBDdmxXM2w0aUc3NTZN0gHKAUFVX3lxTE4zM2poRDJ2OGxGelFjbm5sdXZnWDd1bm9XY1BjZFpfSHg4Z19rNXE0R2FQLUdGSmZWaF95RXlKODdoUFRfcGMtcEFXMjItcUp5eHVaRnJXM3NOOFBnZjVldER6cDJtcFJUTUFVUlpoQW9lQzlXUlJGQmpZeXpqYVhqMzFSSkd1Ujh0UUN6MGJBVVB1TC1fWTZNdzZ6aFJKakt5VmZHRTZUczdmNkx6VWR0YTZYRlEtSVhINGVicW9Xb0Z1X1cyT0RFVFE?oc=5",
+      "subtitle": "IA · Facebook",
+      "title": "BBC News Mundo. . “Ya no necesitas tene…",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPT3Z4SThaY0NHaDdnZi1QQ0lraUpLRmZtcXNFbzUxVHFyYXRfSWZ6YVBWTC1oXzc2VDJPaXc3dDNIa0d6Tmpob0xaVDlsOEZrZ1h6amUzaTJtSzlkYnBLaFhPcUhnY29ReDlEY0NGeV84OEEtNFVBV1BGU0Q1Q2VxbW5KWTRTZ21KSWhNeVU3djQ3cWVYa2dCdHh4a1pVWk05R05KeXdadC1idVpGRGJBdWVzay1sM1N1VlBCRzAydHZaSkZoczVTODJEdkVWZEJ0dzg4emVJM1NJOHBvLWR5SnVuNVM2V1Nu?oc=5",
       "who": [
         "kike"
       ],
@@ -69,9 +69,9 @@
       "tipo": "noticia"
     },
     {
-      "subtitle": "Mundo · El Colombiano",
-      "title": "Marco Rubio habló con el nieto de Raúl…",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSlkwak80Mm9DTEJzM3huVXZ4VW5VbUt1dHlFUmxrcGRsZXFBd2RmMXpzc1YyRXh2ZjhJQk5iLTBpQTJLSm8xY0FBU1VHRlZDQkt5NTFGM2k3cDh1NWJreGwwS284RXRxSXMxWC13ejdFNFNBYWM3ODI2dzlKa0R3eU5JVmctQ0RVeE9xQU80c3pKSWY0X3M0OUU4NWRKYm1U0gGmAUFVX3lxTFB4TkRqaVF5LTAxeDRSQzc1ZVdnYV8xUEhmN2Y1VFF0MktQQWlvNm9rTTNUSjVYcnMzc3Vpei1sTkxmWUdvNUtjZVBaUDcwNFZVbnpOWF85UUdFblotOVhsTmd2SWQ2Z0prdkMycU1obEktSFdoNHFkYUlKV3dha2JpVnZ1ZUNkU3dKQzRNaVVKU0FRRFd4cG45MFg2SHF4d3BXOElVQ0E?oc=5",
+      "subtitle": "Mundo · CNN en Español",
+      "title": "Los demócratas prometen limitar el pode…",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTGZQd181TU93dF9PeEc2NlNycFptOEE1WlpXNmJHamFvLTdXdUdkU0Y5WkZFZDlaVlVXTU1lZXoxYXNWMEFoMEZPNWRfWFVueUVZTmJMaEFBdWFld1pyZ0FxeGVlc3pDcENLRG01UnB0MUNmeWVRQm1yUFNheE5NbURPVmplb2xTSFU1U0stX3pyYnhzQk8w?oc=5",
       "who": [
         "ehilin"
       ],

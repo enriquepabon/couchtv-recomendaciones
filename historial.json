@@ -1,20 +1,5 @@
 [
   {
-    "fecha": "2026-12-02",
-    "fuente": "claude",
-    "mensaje_kike": "Hoy creo oportunidades sin medida",
-    "youtube": "Reggaeton tendencia Colombia",
-    "youtube_por_que": "Lo que domina YouTube en Colombia hoy. Música en vivo, buena calidad de sonido para ver en TV.",
-    "noticias_ia": [
-      "Claude Opus 5.5: más rápido",
-      "Google invierte $40B en Anthropic"
-    ],
-    "noticias_mundo": [
-      "Trump y Xi reducen tensiones",
-      "Tregua arancelaria EE.UU.-China"
-    ]
-  },
-  {
     "fecha": "2026-12-03",
     "fuente": "claude",
     "mensaje_ehilin": "Preciosa, contigo cada momento es magia",
@@ -502,5 +487,14 @@
     "netflix": "En diciembre llegaban las brisas",
     "prime": "El Señor de los Anillos: Los Anillos de…",
     "youtube": "Vicente Fernandez - Sublime Mujer"
+  },
+  {
+    "fecha": "2027-01-02",
+    "fuente": "respaldo",
+    "mensaje_ehilin": "Gracias por ser mi casa, mi amor",
+    "mensaje_kike": "El éxito ya viene en camino",
+    "netflix": "Palacio",
+    "prime": "El Señor de los Anillos: Los Anillos de…",
+    "youtube": "SONIC 4 LA PELÍCULA Tráiler Extendido E…"
   }
 ]
